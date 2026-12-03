@@ -2,9 +2,9 @@
 Self-serve scheduling — availability computation + slot reservation.
 
 Rules (owner-configurable later via admin):
-  - Working days: Monday through Saturday (Sunday closed)
-  - Working hours: 08:00–17:00 local (America/Chicago)
-  - Slot length: 60 minutes, on-the-hour starts (8, 9, 10, ..., 16 → last start is 16:00)
+  - Working days: Monday through Friday (weekends closed)
+  - Working hours: 09:00–17:00 local (America/Chicago)
+  - Slot length: 60 minutes, on-the-hour starts (9, 10, ..., 16 → last start is 16:00)
   - Booking window: next 60 days from today
   - Same-day booking cutoff: 2 hours before the slot
 
@@ -23,8 +23,8 @@ import logging
 logger = logging.getLogger(__name__)
 
 # ---- Config (Mon=0, Sun=6) ------------------------------------------------
-WORKING_WEEKDAYS = {0, 1, 2, 3, 4, 5}  # Mon–Sat
-WORK_START_HOUR = 8
+WORKING_WEEKDAYS = {0, 1, 2, 3, 4}  # Mon–Fri
+WORK_START_HOUR = 9
 WORK_END_HOUR = 17           # last slot starts at 16:00 (ends at 17:00)
 SLOT_MINUTES = 60
 BOOKING_WINDOW_DAYS = 60

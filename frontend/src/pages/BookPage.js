@@ -34,16 +34,45 @@ export default function BookPage() {
   const [error, setError] = useState("");
   const [confirmation, setConfirmation] = useState(null);
 
+  // The API runs on a free Render instance that sleeps when idle and can take
+  // up to a minute to wake. One failed request used to leave the page on
+  // "No availability data". Keep trying while it wakes, then offer a retry.
+  const [attempt, setAttempt] = useState(0);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [waking, setWaking] = useState(false);
+
   useEffect(() => {
     let alive = true;
-    axios
-      .get(`${API}/schedule/availability?days=60`)
-      .then((r) => alive && (setData(r.data), setLoading(false)))
-      .catch(() => alive && setLoading(false));
+    setLoading(true);
+    setLoadFailed(false);
+    setWaking(false);
+    const MAX_TRIES = 8;
+    const run = async () => {
+      for (let i = 0; i < MAX_TRIES && alive; i++) {
+        try {
+          const r = await axios.get(`${API}/schedule/availability?days=60`, { timeout: 20000 });
+          if (!alive) return;
+          if (r.data && Array.isArray(r.data.days) && r.data.days.length) {
+            setData(r.data);
+            setLoading(false);
+            return;
+          }
+        } catch {
+          /* server may be waking up; try again */
+        }
+        if (i === 1 && alive) setWaking(true);
+        await new Promise((res) => setTimeout(res, 4000));
+      }
+      if (alive) {
+        setLoading(false);
+        setLoadFailed(true);
+      }
+    };
+    run();
     return () => {
       alive = false;
     };
-  }, []);
+  }, [attempt]);
 
   // Group days by (year, month) for the paginated calendar view
   const monthsView = useMemo(() => {
@@ -117,7 +146,7 @@ export default function BookPage() {
       <SeoHead
         path="/book"
         title="Book an Appointment | The Shirtless Handyman — New Orleans"
-        description="Pick your own time. Free in-home walkthroughs, phone consults, and project starts — book direct with Ryan. Mon–Sat, 9am–5pm CT."
+        description="Pick your own time. Free in-home walkthroughs, phone consults, and project starts — book direct with Ryan. Mon–Fri, 9am–5pm CT."
         canonical="https://www.theshirtlesshandyman.com/book"
         ogImage="https://images.unsplash.com/photo-1587023705112-34a9b4fe8317?w=1200&h=630&fit=crop&fm=jpg&q=85"
         noindex={false}
@@ -144,7 +173,7 @@ export default function BookPage() {
             Pick your time with Ryan.
           </h1>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl">
-            Real calendar, real availability. Mon–Sat, 9am–5pm Central. What you see open, you can book.
+            Real calendar, real availability. Mon–Fri, 9am–5pm Central. What you see open, you can book.
           </p>
 
           {confirmation ? (
@@ -177,10 +206,28 @@ export default function BookPage() {
               <Section step={2} title="Pick a day + time">
                 {loading ? (
                   <div className="flex items-center gap-2 text-sm text-muted-foreground py-8">
-                    <Loader2 className="w-4 h-4 animate-spin" /> Loading Ryan&rsquo;s calendar…
+                    <Loader2 className="w-4 h-4 animate-spin" />
+                    {waking
+                      ? "Waking up Ryan\u2019s calendar. This can take up to a minute\u2026"
+                      : "Loading Ryan\u2019s calendar\u2026"}
                   </div>
                 ) : !currentMonth ? (
-                  <p className="text-sm text-muted-foreground py-8">No availability data.</p>
+                  <div className="py-8 text-sm text-muted-foreground" data-testid="book-calendar-error">
+                    <p className="mb-3">
+                      Ryan&rsquo;s calendar didn&rsquo;t load. Try again, or text him and he&rsquo;ll pick a time with you.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setAttempt((n) => n + 1)}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-black/20 px-4 py-2 text-foreground hover:bg-black/5 mr-3"
+                      data-testid="book-retry"
+                    >
+                      Try again
+                    </button>
+                    <a href={`sms:+1${PHONE.replace(/-/g, "")}`} className="underline">
+                      Text {PHONE}
+                    </a>
+                  </div>
                 ) : (
                   <>
                     {/* Month header */}

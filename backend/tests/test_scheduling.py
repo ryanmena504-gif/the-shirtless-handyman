@@ -52,25 +52,26 @@ class TestAvailability:
         # days = today + next 60 => 61 entries
         assert len(availability.get("days", [])) == 61
 
-    def test_sundays_closed(self, availability):
+    def test_weekends_closed(self, availability):
         for d in availability["days"]:
-            if d["weekday"] == "Sun":
-                assert d["is_open"] is False, f"Sunday {d['date']} should be closed"
+            if d["weekday"] in ("Sat", "Sun"):
+                assert d["is_open"] is False, f"{d['weekday']} {d['date']} should be closed"
                 assert d["slots"] == []
 
     def test_working_days_have_slots(self, availability):
-        # Find at least one non-today weekday (Mon-Sat) with 9 slots (8-16 starts)
+        # Find at least one non-today weekday (Mon-Fri) with 8 slots (9-16 starts)
         found_full = False
         for i, d in enumerate(availability["days"]):
             if d["is_open"] and i > 0:  # skip today (may be truncated by cutoff)
-                if len(d["slots"]) == 9:
+                if len(d["slots"]) == 8:
                     found_full = True
                     # Verify labels contain expected times
                     labels = [s["label"] for s in d["slots"]]
-                    assert any("8:00" in l for l in labels)
+                    assert any("9:00 AM" in l for l in labels)
+                    assert not any("8:00" in l for l in labels)
                     assert any("4:00" in l for l in labels)
                     break
-        assert found_full, "No working day with 9 full slots found"
+        assert found_full, "No working day with 8 full slots found"
 
     def test_same_day_cutoff(self, availability):
         # today's slots must all start >= now + 2h  (in local America/Chicago)
