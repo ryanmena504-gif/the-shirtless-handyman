@@ -8,7 +8,7 @@
     {
       "path": "/book",
       "slug": "book",
-      "size": 9725
+      "size": 10064
     },
     {
       "path": "/faq",
@@ -171,5 +171,5 @@
       "size": 56677
     }
   ],
-  "generatedAt": "2026-11-23T17:48:05.764Z"
+  "generatedAt": "2026-12-03T17:55:27.941Z"
 }
