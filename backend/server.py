@@ -1193,6 +1193,15 @@ async def create_booking(data: BookingRequest):
         source_endpoint="POST /api/bookings",
     ))
 
+    # Same-day lock-in on GEAUXleads: confirmation text (address + photos),
+    # Jobs row, day-before YES, 2-hour reminder. Failure never fails this booking.
+    if slot_iso:
+        try:
+            from lockin_client import notify_booking
+            notify_booking(name=name, phone=phone, slot_iso=slot_iso, source="book")
+        except Exception:
+            logging.getLogger(__name__).warning("Lock-in notify did not run", exc_info=False)
+
     return {
         "id": booking["id"],
         "status": "confirmed",

@@ -9,7 +9,7 @@ High-converting lead-gen + SEO site for Ryan Mena's NOLA seamless-surfaces busin
 - Interactive Pricing Calculator with estimate confirmation emails
 - AI Chatbot (Claude Sonnet 4.5 via Emergent LLM key) — sales-rep persona
 - Chat booking flow — inline day/time picker inside the chat widget
-- **Self-serve /book calendar** (NEW, Feb 2026): 60-day calendar with real availability, 4 appointment types (walkthrough / phone / site prep / project start), 60-min slots, Mon–Sat 8–5 CT, server-side double-booking prevention (409 on conflict), 2h same-day cutoff
+- **Self-serve /book calendar** (NEW, Feb 2026): 60-day calendar with real availability, 4 appointment types (walkthrough / phone / site prep / project start), 60-min slots, Mon–Fri 9–5 CT, server-side double-booking prevention (409 on conflict), 2h same-day cutoff
 - 3-email follow-up sequence (day 1/3/5) for every lead
 - Google Reviews widget (backend cache + graceful degrade — waiting on correct business Place ID)
 - Promo banner (top of every homeowner page) — "Signature Offer: up to 30 sq ft of radiant heated flooring at no additional charge with every qualifying Signature Grout-Free Bathroom Transformation"

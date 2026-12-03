@@ -322,7 +322,7 @@ export function PricingCalculator({ exclude = [] } = {}) {
                 <p className="text-xs text-white/65 leading-relaxed">
                   {contact.includes("@")
                     ? "Check your inbox in a minute — your estimate is on its way. "
-                    : "Ryan got your quote and will text you back the same day (Mon–Sat). "}
+                    : "Ryan got your quote and will text you back the same day (Mon–Fri). "}
                   Want him sooner? Text{" "}
                   <a href={SMS_LINK} className="text-[#D97757] underline">504-264-4919</a>.
                 </p>
