@@ -47,7 +47,14 @@ function injectRootContent(shell, fragment) {
   if (!re.test(shell)) {
     return shell; // shell doesn't have the expected root — bail out
   }
-  return shell.replace(re, `<div id="root">${fragment}</div>`);
+  // JSON-LD belongs in <head> (rewriteHead adds it there, tagged
+  // data-prerendered). Drop any copy that ended up inside the body snapshot so
+  // crawlers don't see every schema block twice.
+  const cleanFragment = fragment.replace(
+    /<script\s+type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi,
+    "",
+  );
+  return shell.replace(re, () => `<div id="root">${cleanFragment}</div>`);
 }
 
 /**
