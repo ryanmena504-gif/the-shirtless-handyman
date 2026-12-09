@@ -59,6 +59,7 @@ row is Action **Rewrite**; the source has no trailing slash.
 | 31 | `/microcement-covington` | `/microcement-covington/index.html` |
 | 32 | `/microcement-slidell` | `/microcement-slidell/index.html` |
 | 33 | `/walk-in-shower-remodel-new-orleans` | `/walk-in-shower-remodel-new-orleans/index.html` |
+| 34 | `/tub-to-shower-conversion-new-orleans` | `/tub-to-shower-conversion-new-orleans/index.html` |
 There is **no** `/* → /index.html` catch-all. That rule served the homepage
 with status 200 for every unknown URL. Delete it in the dashboard if it is
 still there.

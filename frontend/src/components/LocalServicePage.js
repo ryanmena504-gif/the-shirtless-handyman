@@ -386,6 +386,7 @@ export default function LocalServicePage({ config }) {
                 { slug: "microcement-covington", label: "Microcement in Covington" },
                 { slug: "microcement-slidell", label: "Microcement in Slidell" },
                 { slug: "walk-in-shower-remodel-new-orleans", label: "Walk-in Shower Remodel" },
+                { slug: "tub-to-shower-conversion-new-orleans", label: "Tub-to-Shower Conversion" },
               ]
                 .filter((n) => n.slug !== slug)
                 .map((n) => (

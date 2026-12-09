@@ -236,4 +236,49 @@ export const SERVICE_PAGE_CONFIGS = {
       { q: "Do I get the free heated floor?", a: "When the walk-in is part of a whole-bathroom renovation, yes. I buy the underfloor heating system and install it at no charge. A shower-only remodel is scoped on its own." },
     ],
   },
+  "tub-to-shower-conversion-new-orleans": {
+    slug: "tub-to-shower-conversion-new-orleans",
+    serviceName: "Tub-to-Shower Conversions",
+    serviceType: "Tub-to-shower conversion",
+    city: "New Orleans",
+    title: "Tub-to-Shower Conversion New Orleans | Seamless Microcement — The Shirtless Handyman",
+    description:
+      "Turn a bathtub into a walk-in shower finished in seamless microcement in New Orleans. No grout, no seams, waterproofed wet zone. Free site visit. Call or text 504-264-4919.",
+    eyebrow: "Tub-to-Shower · New Orleans, LA",
+    h1: "Tub-to-shower conversion in New Orleans, finished in seamless microcement.",
+    oneLiner:
+      "Ryan Mena removes the tub and builds a walk-in shower with walls and floor finished in microcement: one continuous surface, no grout lines.",
+    heroParagraph:
+      "A tub-to-shower conversion turns a bathtub into a walk-in shower. I take out the tub, prepare the space, build the shower with a waterproofing layer through the corners, niche, and drain, and hand-trowel microcement over the walls and floor. You get one seamless surface with no grout and no seams. I do the work myself. Plumbing changes are done by a licensed plumber and are separate, and glass enclosures and fixtures are not included.",
+    heroImage: "/portfolio/wetroom-shower-niche.webp",
+    ogImage: "https://www.theshirtlesshandyman.com/portfolio/wetroom-shower-niche.jpg",
+    primaryCta: "Get my free tub-to-shower quote",
+    smsBody: "Hey Ryan, I want to convert my tub to a shower in New Orleans.",
+    defaultProjectType: "Tub-to-shower conversion",
+    benefits: [
+      { icon: "Droplets", title: "No grout, no seams", body: "The shower walls and floor are one continuous microcement surface. There's no grout line for mold to sit in." },
+      { icon: "Layers", title: "Waterproofing comes first", body: "The wet zone gets a waterproofing layer, with the corners, niche, and drain detailed, and then the microcement is sealed." },
+      { icon: "ShieldCheck", title: "I fix what's failing, not cover it", body: "I inspect the floor structure, the drain, and the pan. If something has failed, I show you and we rebuild it." },
+      { icon: "Clock", title: "One craftsman, start to finish", body: "Ryan does the install himself, with no subcontractors. Most single-bathroom microcement installs take 2–5 working days." },
+    ],
+    serviceAreas: [
+      "New Orleans", "Metairie", "Kenner", "Harahan", "Gretna", "Harvey",
+      "Chalmette", "Slidell", "Mandeville", "Covington", "Madisonville",
+    ],
+    whereItShines: [
+      "Older New Orleans bathrooms with a tub nobody uses.",
+      "Homeowners who want a walk-in shower instead of a tub.",
+      "Bathrooms where the old tub surround has stained grout or failing caulk.",
+      "Anyone who wants a seamless, grout-free shower surface.",
+    ],
+    faq: [
+      { q: "What is a tub-to-shower conversion?", a: "It's a remodel that removes a bathtub and replaces it with a walk-in shower. I finish the shower walls and floor in microcement, a thin, hand-troweled coating that is seamless and has no grout lines." },
+      { q: "Can I convert my tub to a walk-in shower?", a: "Often, yes. It depends on the floor structure, the drain location, and whether the pan needs to be rebuilt. I look at that in person at a free site visit before I tell you it can." },
+      { q: "How long does a tub-to-shower conversion take?", a: "Most single-bathroom microcement installs take 2–5 working days, including cure time between coats. Plumbing changes, if needed, are handled by a licensed plumber and can add time. I'll give you a timeline for your bathroom after the site visit." },
+      { q: "Is the plumbing included?", a: "No. Plumbing changes are done by a licensed plumber and are separate. Glass enclosures and fixtures are not included either. Your written quote spells out exactly what is and isn't included." },
+      { q: "Is a microcement shower waterproof?", a: "The waterproofing comes from the system underneath and the sealer on top. I build the wet zone with a waterproofing layer, detail the corners, niche, and drain, and then seal the microcement." },
+      { q: "Do you serve my area?", a: "I work across the New Orleans metro, including Metairie, Kenner, Harahan, Gretna, Harvey, and Chalmette, plus the Northshore: Slidell, Mandeville, Covington, and Madisonville." },
+      { q: "How do I get a quote?", a: "Call or text Ryan at 504-264-4919, use the form on this page, or book a free site visit at theshirtlesshandyman.com/book. Ryan replies the same day, Monday to Friday, 9 am to 5 pm Central, and you get a written quote after the site visit." },
+    ],
+  },
 };
