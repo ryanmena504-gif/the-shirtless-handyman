@@ -47,6 +47,7 @@ export const SERVICE_LINKS = [
   { label: "Microcement in Covington", href: "/microcement-covington" },
   { label: "Microcement in Slidell", href: "/microcement-slidell" },
   { label: "Walk-in shower remodel", href: "/walk-in-shower-remodel-new-orleans" },
+  { label: "Tub-to-shower conversion", href: "/tub-to-shower-conversion-new-orleans" },
 ];
 
 // Plain-English version of the wet-area build. Ryan: adjust wording to match
@@ -88,7 +89,7 @@ export const HOME_FAQ = [
   },
   {
     q: "How long does a microcement bathroom take?",
-    a: "A typical single-bathroom microcement install takes 4–7 working days, including cure time between coats. The room is back in service within 48 hours of the final seal, and the rest of the house stays livable during the work.",
+    a: "A typical single-bathroom microcement install takes 2–5 working days, including cure time between coats. The room is back in service within 48 hours of the final seal, and the rest of the house stays livable during the work.",
   },
   {
     q: "How do I get a quote?",

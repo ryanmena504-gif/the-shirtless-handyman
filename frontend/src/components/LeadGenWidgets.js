@@ -18,6 +18,7 @@ const LEADGEN_ROUTES = [
   "/microcement-covington",
   "/microcement-slidell",
   "/walk-in-shower-remodel-new-orleans",
+  "/tub-to-shower-conversion-new-orleans",
   "/tadelakt-new-orleans",
   "/rockscape-walls-new-orleans",
   "/pool-deck-resurfacing-new-orleans",

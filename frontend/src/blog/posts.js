@@ -88,7 +88,7 @@ export const BLOG_POSTS = [
       { type: "h2", content: "5. How do you waterproof the shower — and can I see the layers?" },
       { type: "p", content: "Ask how the shower is waterproofed. Ask to see past work and the layers used. Ask about the drain and the pan: what happens at the corners, the niche, and where the water leaves the floor. If they can't walk you through that on a finished shower, don't sign." },
       { type: "h2", content: "6. What's your timeline — and what happens if you go over?" },
-      { type: "p", content: "Microcement requires curing time between coats. A 'we'll finish in 3 days' claim for a full bathroom is a red flag. Realistic NOLA timeline: 4–7 days for a single bathroom." },
+      { type: "p", content: "Microcement requires curing time between coats. A 'we'll finish in 3 days' claim for a full bathroom is a red flag. Realistic NOLA timeline: 2–5 working days for a single bathroom." },
       { type: "h2", content: "7. Will you give me an actual finish sample before applying?" },
       { type: "p", content: "Microcement color and texture is subtle. A real installer will hand-apply a small finish sample on a board so you can see — in your actual lighting — what the final wall will look like. If they refuse, that's a problem." },
       { type: "h2", content: "One bonus question" },

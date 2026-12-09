@@ -41,7 +41,7 @@ const CATEGORIES = [
       },
       {
         q: "How long does a microcement bathroom install take?",
-        a: "A typical single-bathroom microcement install takes 4–7 working days including cure time between coats. The room is back in service within 48 hours of the final seal. Rest of the house stays livable during the install.",
+        a: "A typical single-bathroom microcement install takes 2–5 working days including cure time between coats. The room is back in service within 48 hours of the final seal. Rest of the house stays livable during the install.",
       },
       {
         q: "What's the difference between microcement and concrete overlay?",
@@ -99,7 +99,7 @@ const CATEGORIES = [
       },
       {
         q: "How long does the whole process take from first contact to installed bathroom?",
-        a: "Typical timeline: same-day quote after a walkthrough, 2–3 weeks to project start (queue), 4–7 days on-site for a single bathroom, 24–48 hours cure after final seal. Total: about 3–4 weeks from first text to a finished, usable bathroom.",
+        a: "Typical timeline: same-day quote after a walkthrough, 2–3 weeks to project start (queue), 2–5 working days on-site for a single bathroom, 24–48 hours cure after final seal. Total: about 3–4 weeks from first text to a finished, usable bathroom.",
       },
     ],
   },

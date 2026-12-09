@@ -229,6 +229,12 @@ const SEO_ROUTES = [
     description: "Walk-in shower remodels in New Orleans. A three-layer waterproofing system, no grout, no seams, no mold. Free underfloor heating when the shower is part of a whole-bathroom renovation. Call 504-264-4919.",
     ogImage: `${SITE}/portfolio/third-job.webp`,
   },
+  {
+    path: "/tub-to-shower-conversion-new-orleans",
+    title: "Tub-to-Shower Conversion New Orleans | Seamless Microcement — The Shirtless Handyman",
+    description: "Turn a bathtub into a walk-in shower finished in seamless microcement in New Orleans. No grout, no seams, waterproofed wet zone. Free site visit. Call or text 504-264-4919.",
+    ogImage: `${SITE}/portfolio/wetroom-shower-niche.jpg`,
+  },
 ];
 
 module.exports = { SEO_ROUTES, SITE };
