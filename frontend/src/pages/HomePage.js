@@ -40,7 +40,6 @@ const GLOBAL_SCHEMA = {
         "Owner-operated studio in New Orleans for seamless microcement showers built with three-layer waterproofing, plus tadelakt and other seamless surfaces. Founder Ryan Mena personally installs every project — no subcontractors, no franchise.",
       telephone: "+1-504-264-4919",
       email: "ryanmena@theshirtlesshandyman.com",
-      priceRange: "$$-$$$",
       address: {
         "@type": "PostalAddress",
         addressLocality: "New Orleans",
@@ -75,27 +74,22 @@ const GLOBAL_SCHEMA = {
       ],
       founder: { "@id": `${SITE_URL}/about#ryan` },
       employee: { "@id": `${SITE_URL}/about#ryan` },
+      // No prices here on purpose: every job is quoted per project after a free site visit.
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Seamless bathroom packages",
+        name: "Seamless surface services",
         itemListElement: [
           {
             "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Seamless Shower", description: "Microcement or tadelakt shower or tub surround, often over existing tile when it's stable. Starting around $3,000. Quoted per project after a free site visit." },
-            priceCurrency: "USD",
-            priceSpecification: { "@type": "PriceSpecification", minPrice: 3000, priceCurrency: "USD" },
+            itemOffered: { "@type": "Service", name: "Seamless Shower", serviceType: "Microcement shower", description: "Microcement or tadelakt shower or tub surround, often over existing tile when it's stable. Quoted per project after a free site visit." },
           },
           {
             "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Full Seamless Bathroom", description: "Walls, floor, and shower in one continuous waterproof shell. Starting around $6,000; most land between $6,000 and $10,000, and larger or luxury bathrooms are quoted individually. Includes free underfloor heating, supplied and installed at no charge." },
-            priceCurrency: "USD",
-            priceSpecification: { "@type": "PriceSpecification", minPrice: 6000, priceCurrency: "USD" },
+            itemOffered: { "@type": "Service", name: "Full Seamless Bathroom", serviceType: "Bathroom remodel", description: "Walls, floor, and shower in one continuous waterproof shell. Includes free underfloor heating, supplied and installed at no charge. Quoted per project after a free site visit." },
           },
           {
             "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Venetian Plaster & Feature Walls", description: "Venetian plaster, marmorino, Roman clay, and rockscape feature walls. Starting around $3,000. Quoted per project after a free site visit." },
-            priceCurrency: "USD",
-            priceSpecification: { "@type": "PriceSpecification", minPrice: 3000, priceCurrency: "USD" },
+            itemOffered: { "@type": "Service", name: "Venetian Plaster & Feature Walls", serviceType: "Venetian plaster", description: "Venetian plaster, marmorino, Roman clay, and rockscape feature walls. Quoted per project after a free site visit." },
           },
         ],
       },

@@ -63,6 +63,10 @@ export const WATERPROOF_STEPS = [
 // Homepage FAQ — also published as FAQPage schema. Keep answers truthful.
 export const HOME_FAQ = [
   {
+    q: "Who is The Shirtless Handyman?",
+    a: "The Shirtless Handyman is an owner-operated surface-finishing business in New Orleans, Louisiana, run by Ryan Mena. Ryan installs microcement, Venetian plaster, tadelakt, and rockscape walls himself, with no subcontractors.",
+  },
+  {
     q: "What is microcement, exactly?",
     a: "A thin, cement-based coating hand-troweled in layers and sealed. It covers showers, floors, walls, and counters as one continuous surface — the look of polished concrete or stone with no tiles and no grout lines.",
   },
@@ -77,6 +81,18 @@ export const HOME_FAQ = [
   {
     q: "Can it go over my existing tile?",
     a: "Often, yes — once I've inspected it and confirmed it's solid. If the tile or what's behind it is failing, I'll show you and we'll fix that properly instead of covering a problem.",
+  },
+  {
+    q: "What is Venetian plaster?",
+    a: "Venetian plaster is a hand-troweled, lime-based plaster that's burnished to a smooth, stone-like sheen. It's used on interior walls and ceilings for depth and a polished look, and it's one of the finishes Ryan installs alongside microcement.",
+  },
+  {
+    q: "How long does a microcement bathroom take?",
+    a: "A typical single-bathroom microcement install takes 4–7 working days, including cure time between coats. The room is back in service within 48 hours of the final seal, and the rest of the house stays livable during the work.",
+  },
+  {
+    q: "How do I get a quote?",
+    a: "Call or text Ryan at 504-264-4919, send the form on this page, or book a free site visit at theshirtlesshandyman.com/book. Ryan replies the same day, Monday to Friday, 9 am to 5 pm Central, and you get a written quote after the site visit.",
   },
   {
     q: "What does it cost?",

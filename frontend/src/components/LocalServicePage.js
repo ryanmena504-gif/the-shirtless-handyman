@@ -49,8 +49,6 @@ export default function LocalServicePage({ config }) {
     serviceAreas,
     whereItShines,
     faq,
-    priceLow,
-    priceHigh,
     defaultProjectType,
     oneLiner,
     showWhyShowersDontLeak,
@@ -75,28 +73,11 @@ export default function LocalServicePage({ config }) {
           url: "https://www.theshirtlesshandyman.com",
           "@id": "https://www.theshirtlesshandyman.com/#business",
           telephone: "+1-504-264-4919",
-          priceRange: "$$-$$$",
           areaServed: { "@type": "City", name: city },
         },
         areaServed: { "@type": "City", name: city },
         serviceType,
-        // Pricing is only emitted when the config has real numbers. Pages for
-        // services Ryan prices purely per project (no published range) skip it
-        // rather than inventing one.
-        ...(priceLow
-          ? {
-              priceRange: priceHigh
-                ? `$${priceLow.toLocaleString()}–$${priceHigh.toLocaleString()}`
-                : `From $${priceLow.toLocaleString()}`,
-              offers: {
-                "@type": "AggregateOffer",
-                priceCurrency: "USD",
-                lowPrice: String(priceLow),
-                ...(priceHigh ? { highPrice: String(priceHigh) } : {}),
-                availability: "https://schema.org/InStock",
-              },
-            }
-          : {}),
+        // No price or priceRange in structured data: every job is quoted per project.
       },
       {
         "@type": "BreadcrumbList",

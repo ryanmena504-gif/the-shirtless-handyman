@@ -55,6 +55,10 @@ row is Action **Rewrite**; the source has no trailing slash.
 | 27 | `/bywater-handyman` | `/bywater-handyman/index.html` |
 | 28 | `/french-quarter-handyman` | `/french-quarter-handyman/index.html` |
 | 29 | `/garden-district-handyman` | `/garden-district-handyman/index.html` |
+| 30 | `/microcement-mandeville` | `/microcement-mandeville/index.html` |
+| 31 | `/microcement-covington` | `/microcement-covington/index.html` |
+| 32 | `/microcement-slidell` | `/microcement-slidell/index.html` |
+| 33 | `/walk-in-shower-remodel-new-orleans` | `/walk-in-shower-remodel-new-orleans/index.html` |
 There is **no** `/* → /index.html` catch-all. That rule served the homepage
 with status 200 for every unknown URL. Delete it in the dashboard if it is
 still there.
@@ -91,3 +95,12 @@ node scripts/check-route-heads.js          # checks the live site, with and with
 Every line should say `OK`. Social apps cache previews; re-scrape a link in
 Facebook's Sharing Debugger (https://developers.facebook.com/tools/debug/) to
 refresh it.
+
+## Known gap (checked 2026-12-08)
+
+`node scripts/check-route-heads.js` reported the four no-slash URLs in rows
+30-33 serving the **homepage** head (title + canonical) until those rules are
+added in the dashboard. Also, unknown URLs (for example `/nope`) returned
+status 200 with the homepage, which means the old `/* -> /index.html`
+catch-all is still in the dashboard. Delete it so unknown paths return the
+real 404. Both are dashboard-only changes; nothing in this repo can fix them.
