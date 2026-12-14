@@ -112,6 +112,9 @@ function App() {
             {/* Blog */}
             <Route path="/blog" element={<BlogIndexPage />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
+            {/* /journal -> /blog (the live journal is served at /blog) */}
+            <Route path="/journal" element={<Navigate to="/blog" replace />} />
+            <Route path="/journal/*" element={<Navigate to="/blog" replace />} />
 
             {/* About */}
             <Route path="/about" element={<AboutPage />} />

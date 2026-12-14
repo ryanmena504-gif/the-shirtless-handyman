@@ -50,6 +50,7 @@ function rewriteRules() {
     destination: `${r.path}/index.html`,
   }));
   rules.push({ type: "redirect", source: "/work", destination: "/portfolio" });
+  rules.push({ type: "redirect", source: "/journal", destination: "/blog" });
   for (const source of SPA_FALLBACKS) {
     rules.push({ type: "rewrite", source, destination: "/index.html" });
   }

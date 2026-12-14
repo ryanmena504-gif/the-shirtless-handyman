@@ -70,7 +70,7 @@ Unknown paths then match no file and no rule, and Render returns
 A few real app routes are not prerendered files. The script adds rewrites
 only for those (`/admin`, `/contractor/*`, `/share/*`, `/analysis/*`,
 `/results/*`, `/contractors`) so they still load the SPA shell. `/work`
-redirects to `/portfolio`.
+redirects to `/portfolio`, and `/journal` redirects to `/blog`.
 
 When you add a route to `frontend/scripts/seo-routes.js`, re-run the script
 and add the new rewrite. Do not put the catch-all back.

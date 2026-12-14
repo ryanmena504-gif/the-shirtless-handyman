@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Button } from "./ui/button";
 import { Navbar } from "./Navbar";
 import { InstantQuoteForm } from "./InstantQuoteForm";
@@ -8,7 +8,7 @@ import { GoogleReviews } from "./GoogleReviews";
 import { SeoHead } from "./SeoHead";
 import { WhyShowersDontLeak } from "./WhyShowersDontLeak";
 import {
-  ArrowRight, Upload, ShieldCheck, Droplets, Layers, Clock,
+  ArrowRight, Calendar, Upload, ShieldCheck, Droplets, Layers, Clock,
   Sparkles, CheckCircle, MessageCircle, Phone, Wrench, Paintbrush, Award, Flame,
 } from "lucide-react";
 import { HEATED_FLOORS_OFFER_SHORT, scrollToQuoteForm } from "../lib/contact";
@@ -144,6 +144,15 @@ export default function LocalServicePage({ config }) {
               >
                 {primaryCta || "Get my free quote"}
                 <ArrowRight className="w-4 h-4 ml-2" />
+              </Button>
+              <Button
+                asChild
+                className="h-13 px-7 rounded-full bg-white text-[#0E0E0E] font-semibold hover:bg-white/90"
+              >
+                <Link to="/book" data-testid={`${slug}-cta-book`}>
+                  <Calendar className="w-4 h-4 mr-2" />
+                  Book a site visit
+                </Link>
               </Button>
               <a href={TEL_LINK} data-testid={`${slug}-cta-call`}>
                 <Button variant="outline" className="h-13 px-7 rounded-full border-white/30 text-white hover:bg-white/10 font-medium">
@@ -415,6 +424,14 @@ export default function LocalServicePage({ config }) {
             Free preview. No account. Real cost estimate. Built by Ryan Mena, born in NOLA.
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
+            <Button
+              asChild
+              className="h-13 px-7 rounded-full bg-white text-[#0E0E0E] font-semibold hover:bg-white/90"
+            >
+              <Link to="/book" data-testid={`${slug}-cta-final-book`}>
+                <Calendar className="w-4 h-4 mr-2" /> Book a site visit
+              </Link>
+            </Button>
             <Button
               onClick={() => navigate("/upload")}
               className="h-13 px-7 rounded-full bg-[#D97757] text-white font-medium hover:bg-[#C56545]"
