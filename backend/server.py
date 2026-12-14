@@ -147,6 +147,7 @@ async def health():
     sleeping free Render instance is awake before anyone submits a form.
     Reports which delivery paths are configured — never their values."""
     import airtable_leads
+    import openbot_webhook
     return {
         "ok": True,
         "database": _database_label(),
@@ -155,6 +156,7 @@ async def health():
         "email": bool(os.environ.get("RESEND_API_KEY", "").strip() and os.environ.get("LEAD_NOTIFICATION_EMAIL", "").strip()),
         "sms": bool(os.environ.get("TWILIO_ACCOUNT_SID", "").strip() and os.environ.get("TWILIO_FROM_NUMBER", "").strip()),
         "make_webhook": bool(lead_webhook._webhook_url()),
+        "openbot_webhook": openbot_webhook.is_configured(),
         "chat": chat_mode(),
     }
 
@@ -1191,6 +1193,7 @@ async def create_booking(data: BookingRequest):
         notes=booking["notes"],
         lead_id=booking["id"],
         source_endpoint="POST /api/bookings",
+        booking_slot=slot_iso or f"{pref_date} {pref_time}".strip(),
     ))
 
     # Same-day lock-in on GEAUXleads: confirmation text (address + photos),

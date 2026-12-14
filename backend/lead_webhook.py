@@ -101,7 +101,8 @@ def build_lead_payload(lead_source: str, *,
                        timeline: str = "",
                        notes: str = "",
                        lead_id: str = "",
-                       source_endpoint: str = "") -> dict:
+                       source_endpoint: str = "",
+                       booking_slot: str = "") -> dict:
     """Build the canonical Make/Airtable payload for one customer submission."""
     payload = _empty_payload()
     payload.update({
@@ -122,6 +123,8 @@ def build_lead_payload(lead_source: str, *,
         payload["lead_id"] = lead_id
     if source_endpoint:
         payload["source_endpoint"] = source_endpoint
+    if booking_slot:
+        payload["booking_slot"] = booking_slot.strip()
     return payload
 
 
@@ -178,6 +181,11 @@ def forward_lead(payload: dict) -> None:
         airtable_leads.push_lead_background(payload)
     except Exception as e:  # noqa: BLE001
         logger.error("airtable_leads dispatch failed: %s", e)
+    try:
+        import openbot_webhook
+        openbot_webhook.dispatch_lead_background(payload)
+    except Exception as e:  # noqa: BLE001
+        logger.warning("openbot_webhook dispatch failed: %s", e)
     url = _webhook_url()
     if not url:
         if not _missing_url_warned:
