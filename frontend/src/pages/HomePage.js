@@ -11,7 +11,8 @@ import { WhyShowersDontLeak } from "../components/WhyShowersDontLeak";
 import { ScrollReveal, MagneticButton } from "../components/cinematic";
 import { motion } from "framer-motion";
 import { ArrowRight, Upload, Sparkles, DollarSign, ChevronRight, MessageCircle, Phone, Droplets, ShieldCheck, Paintbrush, AlertCircle, Layers, CalendarCheck, Wrench, Home, Clock, CheckCircle, Star, Gem, Hammer, User, Flame, ClipboardCheck, HandCoins, Search, Mail, MapPin } from "lucide-react";
-import { TEL_LINK as TEL_HREF, EMAIL, HOURS_LABEL, SERVICE_AREA_LABEL, HEATED_FLOORS_OFFER_SHORT, HEATED_FLOORS_OFFER_LONG, scrollToQuoteForm, PRICING_HEADLINE, PRICING_SUBHEAD, PRICE_SHOWER, PRICE_FULL_BATH, PRICE_FULL_BATH_RANGE, PRICE_WALLS } from "../lib/contact";
+import { TEL_LINK as TEL_HREF, EMAIL, HOURS_LABEL, SERVICE_AREA_LABEL, HEATED_FLOORS_OFFER_SHORT, HEATED_FLOORS_OFFER_LONG, TRAVEL_POLICY_SHORT, PAYMENT_TERMS_SHORT, TYPICAL_WINDOW_SHORT, SIGNATURE_FINISHES, scrollToQuoteForm, PRICING_HEADLINE, PRICING_SUBHEAD, PRICE_SHOWER, PRICE_FULL_BATH, PRICE_FULL_BATH_RANGE, PRICE_WALLS } from "../lib/contact";
+import { buildBookUrl, saveLeadContext } from "../lib/leadContext";
 import { HOME_FAQ, TESTIMONIALS, BEFORE_AFTER, SERVICE_LINKS, WATERPROOF_STEPS } from "../lib/homeContent";
 
 const HERO_BG = "/portfolio/shower-led-niche.webp";
@@ -37,7 +38,7 @@ const GLOBAL_SCHEMA = {
       logo: `${SITE_URL}/portfolio/microcement-vanity-bathroom.jpg`,
       image: `${SITE_URL}/portfolio/shower-led-niche.jpg`,
       description:
-        "Owner-operated studio in New Orleans for seamless microcement showers built with three-layer waterproofing, plus tadelakt and other seamless surfaces. Founder Ryan Mena personally installs every project — no subcontractors, no franchise.",
+        "New Orleans-based, owner-operated residential studio for seamless microcement showers built with three-layer waterproofing, plus tadelakt, Venetian plaster, and rockscape feature walls. Founder Ryan Mena personally installs every project for homeowners, residential GCs, custom home builders, remodelers, designers, and residential property managers — no subcontractors, no franchise.",
       telephone: "+1-504-264-4919",
       email: "ryanmena@theshirtlesshandyman.com",
       address: {
@@ -85,7 +86,7 @@ const GLOBAL_SCHEMA = {
           },
           {
             "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "Full Seamless Bathroom", serviceType: "Bathroom remodel", description: "Walls, floor, and shower in one continuous waterproof shell. Includes free underfloor heating, supplied and installed at no charge. Quoted per project after a free site visit." },
+            itemOffered: { "@type": "Service", name: "Full Seamless Bathroom", serviceType: "Bathroom remodel", description: "Walls, floor, and shower in one continuous waterproof shell. Includes free underfloor heating up to 88 sq ft with any whole-bathroom renovation or whole-floor coating. Rough ballpark $6,000–$10,000; exact pricing written after a free on-site estimate." },
           },
           {
             "@type": "Offer",
@@ -101,8 +102,8 @@ const GLOBAL_SCHEMA = {
       slogan: "No grout. No seams. No mold.",
       makesOffer: {
         "@type": "Offer",
-        name: "Free underfloor heating",
-        description: "Underfloor heating system purchased and installed free with any whole-bathroom renovation or whole-floor coating.",
+        name: "Free underfloor heating (up to 88 sq ft)",
+        description: "Underfloor heating up to 88 sq ft supplied and installed free with any whole-bathroom renovation or whole-floor coating.",
         price: "0",
         priceCurrency: "USD",
       },
@@ -244,7 +245,7 @@ export default function HomePage() {
           <div className="max-w-7xl mx-auto px-6 md:px-12 w-full">
             <div className="max-w-2xl">
               <p className="text-xs uppercase tracking-[0.25em] font-bold text-[#D97757] mb-6">
-                Microcement Showers &amp; Bathrooms · New Orleans + Northshore
+                Residential Microcement &amp; Seamless Surfaces · New Orleans-Based
               </p>
 
               <h1
@@ -260,11 +261,11 @@ export default function HomePage() {
                 className="text-base md:text-lg leading-relaxed text-white/80 mb-3 max-w-xl"
                 data-testid="hero-sub"
               >
-                Three layers of waterproofing under every seamless shower. No grout, no seams, no mold, and no leaks waiting to happen.
+                Three layers of waterproofing under every seamless residential shower, floor, and wall. No grout, no seams, no mold — typical 2 to 5 day finish windows for homeowners, residential GCs, custom home builders, remodelers, designers, and property managers.
               </p>
 
-              <p className="text-sm text-white/50 mb-6">
-                Personally installed by Ryan Mena · New Orleans metro &amp; the Northshore.
+              <p className="text-sm text-white/55 mb-6">
+                Orleans Parish-based · personally installed by Ryan Mena · free travel within ~1 hr of New Orleans (customer covers fuel beyond).
               </p>
 
               {/* CTAs — book a visit first, then phone, then the quote form */}
@@ -489,6 +490,71 @@ export default function HomePage() {
               </a>
             ))}
           </div>
+
+          {/* Exact four flat architectural finishes */}
+          <div className="mt-16 pt-14 border-t border-border/40" data-testid="home-signature-finishes">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+              <div>
+                <p className="text-xs uppercase tracking-[0.25em] font-bold text-[#D97757] mb-2">
+                  Signature Flat Finishes
+                </p>
+                <h3
+                  className="text-2xl md:text-3xl font-light tracking-tight text-foreground"
+                  style={{ fontFamily: "'Fraunces', serif" }}
+                >
+                  Four smooth, flat looks — no heavy texture.
+                </h3>
+              </div>
+              <Link
+                to="/finishes"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D97757] hover:text-[#C56545]"
+                data-testid="home-finishes-all-link"
+              >
+                See all finishes &amp; sample boards <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {SIGNATURE_FINISHES.map((f) => (
+                <div
+                  key={f.id}
+                  className="rounded-2xl overflow-hidden border border-border/40 bg-card flex flex-col"
+                  data-testid={`home-finish-${f.id}`}
+                >
+                  <div className="aspect-[4/3] overflow-hidden bg-muted">
+                    <img
+                      src={f.image}
+                      alt={`${f.name} — ${f.description}`}
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="p-4 flex flex-col flex-1">
+                    <p className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground mb-1">
+                      {f.category}
+                    </p>
+                    <h4 className="text-base font-semibold text-foreground flex items-center gap-2 mb-1.5">
+                      <span
+                        className="inline-block w-3.5 h-3.5 rounded-full border border-black/15 shrink-0"
+                        style={{ backgroundColor: f.swatch }}
+                        aria-hidden="true"
+                      />
+                      {f.name}
+                    </h4>
+                    <p className="text-xs text-muted-foreground leading-relaxed mb-4 flex-1">
+                      {f.description}
+                    </p>
+                    <Link
+                      to={buildBookUrl({ finishTone: f.name, source: "home_finish_card" })}
+                      onClick={() => saveLeadContext({ finishTone: f.name, source: "home_finish_card" })}
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-[#D97757] hover:text-[#C56545]"
+                    >
+                      Book site visit with this finish <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -576,7 +642,7 @@ export default function HomePage() {
               <Flame className="w-4 h-4" aria-hidden="true" /> The heated floors are on me
             </p>
             <h2 className="text-3xl md:text-4xl font-light tracking-tight leading-tight mb-4" style={{ fontFamily: "'Fraunces', serif" }}>
-              Free underfloor heating with any full bathroom or whole-floor coating.
+              Free underfloor heating (up to 88 sq ft) with any full bathroom or whole-floor coating.
             </h2>
             <p className="text-base text-white/85 leading-relaxed">
               {HEATED_FLOORS_OFFER_LONG} Warm floors on cold mornings, at no extra cost.
@@ -649,7 +715,7 @@ export default function HomePage() {
                   I'm Ryan, born and raised in New Orleans. I spent years installing tile in NOLA bathrooms — and watching that exact same tile fail inside a decade. It's not the tile's fault. It's just the wrong material for this climate.
                 </p>
                 <p>
-                  So I went and learned the alternative. Microcement. Tadelakt. Marmorino. Sculpted rockscape. Surfaces that don't have seams to fail. Surfaces that look like a Tulum hotel or a Moroccan riad — built so there's no grout to fail.
+                  So I went and learned the alternative. Microcement. Tadelakt. Marmorino. Sculpted rockscape. Surfaces that don&apos;t have seams to fail. Smooth, architectural residential finishes — built so there&apos;s no grout to fail.
                 </p>
                 <p>
                   Now that's all I do. One craftsman. Real materials. Photos of every step. <strong className="text-[#1A3C34] font-semibold">You text me, I show up, I treat your home like my own.</strong> That's the whole pitch.
@@ -712,9 +778,9 @@ export default function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-0 md:gap-0">
             {[
               { num: "01", icon: Phone, title: "Call, text, or send the form", desc: "Tell me what you've got. A couple of photos helps, but isn't required." },
-              { num: "02", icon: Search, title: "Free site visit", desc: "I look at everything — including what's behind the tile — and explain the waterproofing plan in plain English." },
-              { num: "03", icon: ClipboardCheck, title: "Written quote", desc: "Priced for your project, with the scope spelled out. No pressure, no surprise add-ons." },
-              { num: "04", icon: CalendarCheck, title: "Deposit, then I build it", desc: "A deposit locks your dates. I do the work myself, start to finish." },
+              { num: "02", icon: Search, title: "Free on-site estimate", desc: "I inspect the base — including what's behind existing tile — and walk you through the waterproofing plan in plain English." },
+              { num: "03", icon: ClipboardCheck, title: "Written project quote", desc: "Exact pricing is written only after the site visit, with scope spelled out clearly. No binding guesswork beforehand." },
+              { num: "04", icon: CalendarCheck, title: "50% deposit, then 2–5 day build", desc: "50% deposit locks your spot, 50% due at completion. Typical 2 to 5 working day finish window — I do the work myself." },
             ].map((step, i) => (
               <div key={step.title} className="relative flex flex-col items-center text-center px-6 py-8" data-testid={`step-${i}`}>
                 {/* Connector line */}
@@ -738,10 +804,10 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
           <div className="max-w-2xl">
             <p className="text-[11px] uppercase tracking-[0.22em] font-bold text-[#D97757] mb-2">
-              For Contractors &amp; Remodelers
+              For Residential GCs, Custom Builders, Remodelers, Designers &amp; PMs
             </p>
             <p className="text-base md:text-lg text-white/85 leading-snug" style={{ fontFamily: "'Fraunces', serif" }}>
-              You run the job. I install the seamless surface — microcement, tadelakt, venetian, rockscape. Bill more, same schedule.
+              You run the residential job. I handle the seamless surface in a typical 2 to 5 day window — over sound tile after base inspection, with physical sample boards dropped off in person.
             </p>
           </div>
           <button
@@ -749,7 +815,7 @@ export default function HomePage() {
             className="inline-flex items-center gap-2 h-11 px-6 rounded-full border border-white/25 text-white hover:bg-white/10 text-sm font-medium whitespace-nowrap transition-colors"
             data-testid="contractor-strip-cta"
           >
-            See how it works
+            Request sample boards &amp; B2B sheet
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
@@ -859,7 +925,7 @@ export default function HomePage() {
             <div className="bg-[#0E0E0E] border-2 border-[#D97757]/40 rounded-2xl p-8 flex flex-col relative" data-testid="pricing-full-bathroom">
               <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
                 <span className="px-4 py-1 rounded-full bg-[#D97757] text-white text-[10px] font-bold uppercase tracking-wider whitespace-nowrap">
-                  Free heated floors
+                  Free heated floors (up to 88 sq ft)
                 </span>
               </div>
               <div className="w-11 h-11 rounded-xl bg-[#D97757]/15 flex items-center justify-center mb-5">
@@ -941,9 +1007,14 @@ export default function HomePage() {
             </div>
           </div>
 
-          <p className="text-center text-xs md:text-sm text-muted-foreground/80 mt-10 max-w-2xl mx-auto leading-relaxed">
-            The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish. You get it in writing before any work starts.
-          </p>
+          <div className="mt-10 max-w-3xl mx-auto rounded-2xl border border-border/50 bg-[#F5F1EA]/70 p-5 text-center space-y-1.5" data-testid="pricing-terms-box">
+            <p className="text-xs md:text-sm font-medium text-foreground">
+              $1,500 minimum job size · Shower floor redos roughly $1,500–$3,000 · No upper ceiling on full custom homes.
+            </p>
+            <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
+              Every figure above is a rough pre-visit ballpark, never a binding quote. {PAYMENT_TERMS_SHORT} {TYPICAL_WINDOW_SHORT} {TRAVEL_POLICY_SHORT}
+            </p>
+          </div>
         </div>
       </section>
 

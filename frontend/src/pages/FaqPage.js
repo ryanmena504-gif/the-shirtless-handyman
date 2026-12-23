@@ -25,7 +25,7 @@ const CATEGORIES = [
       },
       {
         q: "How much does microcement cost in New Orleans?",
-        a: "Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish.",
+        a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): most residential projects land between $3,000 and $10,000, and exact pricing is always written after a free on-site estimate. Shower floor redos run roughly $1,500–$3,000. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 (most $6,000–$10,000) and include free underfloor heating up to 88 sq ft. Venetian plaster and feature walls start around $3,000. Payment terms are 50% deposit upfront and 50% due at completion.",
       },
       {
         q: "Can I install microcement over existing tile?",
@@ -63,7 +63,7 @@ const CATEGORIES = [
       },
       {
         q: "How much does tadelakt cost?",
-        a: "Tadelakt follows the same pricing as microcement, though the final number can differ with prep, application complexity, and wet-area requirements. Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish.",
+        a: "Tadelakt follows the same rough ballpark structure as microcement ($1,500 minimum, most residential projects $3,000–$10,000, no upper ceiling), though the exact written quote depends on surface prep, application complexity, and wet-area requirements after a free on-site estimate. Full bathrooms and whole-floor coatings include free underfloor heating up to 88 sq ft. Payment terms are 50% deposit to start and 50% at completion.",
       },
     ],
   },
@@ -99,7 +99,7 @@ const CATEGORIES = [
       },
       {
         q: "How long does the whole process take from first contact to installed bathroom?",
-        a: "Typical timeline: same-day quote after a walkthrough, 2–3 weeks to project start (queue), 2–5 working days on-site for a single bathroom, 24–48 hours cure after final seal. Total: about 3–4 weeks from first text to a finished, usable bathroom.",
+        a: "It starts with a free on-site walkthrough and a written quote. Once approved with a 50% deposit, we set your schedule based on current availability (no fixed start date is promised until confirmed on the calendar). A typical single-bathroom microcement install runs 2 to 5 working days on site, with the remaining 50% due at completion.",
       },
     ],
   },
@@ -109,7 +109,7 @@ const CATEGORIES = [
     questions: [
       {
         q: "Where in New Orleans does The Shirtless Handyman work?",
-        a: "The greater New Orleans metro — Orleans, Jefferson, St. Bernard, and St. Tammany parishes. Named neighborhoods and cities: Uptown, Lakeview, Mid-City, Bywater, French Quarter, Garden District, Carrollton, Marigny, Metairie, Kenner, Harahan, Gretna, Harvey, Marrero, Chalmette, and Slidell. Ryan travels to the client for consults and installs.",
+        a: "I'm New Orleans-based (Orleans Parish) and work on residential projects across Orleans, Jefferson, St. Bernard, and St. Tammany parishes — Uptown, Lakeview, Mid-City, Bywater, French Quarter, Garden District, Carrollton, Marigny, Metairie, Kenner, Harahan, Gretna, Harvey, Marrero, Chalmette, Mandeville, Covington, and Slidell. Travel is free within ~1 hour of New Orleans; beyond ~1 hour, the customer covers vehicle fuel.",
       },
       {
         q: "Who is Ryan Mena?",
@@ -129,7 +129,7 @@ const CATEGORIES = [
       },
       {
         q: "Are there any current promotions?",
-        a: "Yes. Every whole-bathroom renovation or whole-floor coating includes free underfloor heating — I buy the system and install it at no charge. Contact Ryan to confirm project qualification.",
+        a: "Yes. Every whole-bathroom renovation or whole-floor coating includes free underfloor heating up to 88 sq ft — supplied and installed at no charge. Contact Ryan during your free on-site estimate to confirm scope details.",
       },
     ],
   },
@@ -143,7 +143,7 @@ const CATEGORIES = [
       },
       {
         q: "Is The Seamless Studio accurate?",
-        a: "The previews show realistic finish styles and rough color/texture matches. The cost estimate is a ballpark based on visible surface area and finish type. For a fixed quote, book a free in-home walkthrough — the real number depends on prep, substrate, and material choices that only an in-person assessment can confirm.",
+        a: "The previews show realistic finish styles and rough color/texture direction. Any cost figure is a rough pre-visit ballpark only. Exact pricing is always written after a free on-site estimate, once Ryan checks the substrate, waterproofing needs, and finish selections in person.",
       },
     ],
   },

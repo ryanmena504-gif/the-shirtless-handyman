@@ -1,7 +1,8 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import axios from "axios";
 import { toast } from "sonner";
-import { ArrowRight, Phone, MessageCircle, Mail } from "lucide-react";
+import { ArrowRight, Phone, MessageCircle, Mail, Calendar } from "lucide-react";
 import { Input } from "./ui/input";
 import { Button } from "./ui/button";
 import { trackEvent, identifyLead } from "../lib/tracking";
@@ -9,6 +10,7 @@ import { tagLeadSource } from "../utils/leadSource";
 import {
   PHONE_DISPLAY, TEL_LINK, REPLY_PROMISE, PROJECT_TYPES, smsLink, mailtoLink,
 } from "../lib/contact";
+import { buildBookUrl, saveLeadContext } from "../lib/leadContext";
 
 import { API } from "../lib/apiBase";
 
@@ -61,6 +63,12 @@ export const InstantQuoteForm = ({
       project_type: projectType || defaultProjectType,
       source: taggedSource,
     };
+    saveLeadContext({
+      name: payload.name,
+      phone: payload.phone,
+      projectType: payload.project_type,
+      source,
+    });
     try {
       await axios.post(`${API}/leads/quick`, payload, { timeout: 15000 });
       trackEvent("quick_lead_submitted", { source: taggedSource });
@@ -83,22 +91,37 @@ export const InstantQuoteForm = ({
     `\n(sent from your website)`;
 
   if (done) {
+    const bookHref = buildBookUrl({
+      appointmentType: "walkthrough",
+      projectType: projectType || defaultProjectType,
+      source,
+    });
     return (
       <div
         id={id}
         data-quote-form
-        className={`rounded-2xl p-5 text-center ${
+        className={`rounded-2xl p-5 text-center space-y-2.5 ${
           isDark ? "bg-white/10 border border-white/20" : "bg-[#1A3C34]/5 border border-[#1A3C34]/20"
         } ${className}`}
         data-testid="instant-quote-success"
       >
         <p className={`text-sm font-semibold ${isDark ? "text-white" : "text-foreground"}`}>
-          ✓ Got it, {name.trim().split(" ")[0]}. You're on my list.
+          ✓ Got it, {name.trim().split(" ")[0]}. You&apos;re on Ryan&apos;s list.
         </p>
-        <p className={`text-xs mt-1 ${isDark ? "text-white/60" : "text-muted-foreground"}`}>
-          Expect a text from Ryan at {phone.trim()}. In a hurry? Call{" "}
+        <p className={`text-xs ${isDark ? "text-white/65" : "text-muted-foreground"}`}>
+          Expect a text from Ryan at {phone.trim()} same day (Mon–Fri). In a hurry? Call{" "}
           <a href={TEL_LINK} className="underline underline-offset-2 font-semibold">{PHONE_DISPLAY}</a>.
         </p>
+        <div className="pt-1">
+          <Link
+            to={bookHref}
+            className="inline-flex items-center justify-center gap-1.5 h-10 px-5 rounded-full bg-[#D97757] hover:bg-[#C56545] text-white text-xs font-semibold transition-colors"
+            data-testid="instant-quote-success-book"
+          >
+            <Calendar className="w-3.5 h-3.5" />
+            Pick your free walkthrough slot now
+          </Link>
+        </div>
       </div>
     );
   }

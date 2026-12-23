@@ -17,6 +17,8 @@ def _build_lead_html(lead: dict) -> str:
     zip_code = lead.get("zip_code") or ""
     description = lead.get("project_description") or ""
     style = lead.get("selected_design_style") or ""
+    budget = lead.get("budget") or ""
+    project_type = lead.get("project_type") or ""
     source = lead.get("source") or "quote_form"
     tel_link = f"tel:{phone.replace(' ', '').replace('-', '').replace('(', '').replace(')', '')}" if phone else ""
     sms_link = f"sms:{phone.replace(' ', '').replace('-', '').replace('(', '').replace(')', '')}" if phone else ""
@@ -34,8 +36,10 @@ def _build_lead_html(lead: dict) -> str:
       <tr><td style="padding:6px 0; color:#666; width:120px;">Phone</td><td style="padding:6px 0; font-weight:600;"><a href="{tel_link}" style="color:#1A3C34; text-decoration:none;">{phone}</a></td></tr>
       <tr><td style="padding:6px 0; color:#666;">Email</td><td style="padding:6px 0; font-weight:600;"><a href="mailto:{email}" style="color:#1A3C34; text-decoration:none;">{email}</a></td></tr>
       <tr><td style="padding:6px 0; color:#666;">ZIP</td><td style="padding:6px 0; font-weight:600;">{zip_code}</td></tr>
-      {f'<tr><td style="padding:6px 0; color:#666;">Design Style</td><td style="padding:6px 0; font-weight:600;">{style}</td></tr>' if style else ''}
-      {f'<tr><td style="padding:6px 0; color:#666; vertical-align:top;">Project</td><td style="padding:6px 0;">{description}</td></tr>' if description else ''}
+      {f'<tr><td style="padding:6px 0; color:#666;">Project Type</td><td style="padding:6px 0; font-weight:600;">{project_type}</td></tr>' if project_type else ''}
+      {f'<tr><td style="padding:6px 0; color:#666;">Design / Finish</td><td style="padding:6px 0; font-weight:600;">{style}</td></tr>' if style else ''}
+      {f'<tr><td style="padding:6px 0; color:#666;">Rough Estimate</td><td style="padding:6px 0; font-weight:600;">{budget}</td></tr>' if budget else ''}
+      {f'<tr><td style="padding:6px 0; color:#666; vertical-align:top;">Notes</td><td style="padding:6px 0;">{description}</td></tr>' if description else ''}
     </table>
     <table cellpadding="0" cellspacing="0" border="0" style="margin-top:24px;"><tr>
       <td style="padding-right:8px;"><a href="{tel_link}" style="background:#D97757; color:#fff; text-decoration:none; padding:12px 22px; border-radius:999px; font-size:14px; font-weight:600; display:inline-block;">Call back now</a></td>
@@ -110,10 +114,10 @@ def _build_estimate_confirmation_html(lead: dict) -> str:
       </td></tr>
     </table>
     <p style="margin:18px 0; font-size:13px; color:#555; line-height:1.6;">
-      <strong>What&rsquo;s included:</strong> substrate prep + bonding primer, premium materials &amp; pigment, 5&ndash;7 hand-applied layers, topcoat sealing for a 10-year finish.
+      <strong>What&rsquo;s included:</strong> substrate prep + bonding primer, waterproofing layers, hand-troweled finish coats, and protective topcoat sealing. Whole-bathroom renovations and whole-floor coatings include free underfloor heating up to 88 sq ft.
     </p>
     <p style="margin:18px 0; font-size:13px; color:#555; line-height:1.6;">
-      <strong>What&rsquo;s next:</strong> I&rsquo;ll text you within the hour to confirm the details and offer a free in-person walkthrough. The final quote is locked in after I see the space.
+      <strong>Important note:</strong> This is a rough pre-visit ballpark only ($1,500 minimum job size). Exact written pricing follows a free on-site estimate. Payment terms are 50% deposit to start and 50% due at completion.
     </p>
     <table cellpadding="0" cellspacing="0" border="0" style="margin-top:24px;"><tr>
       <td style="padding-right:8px;"><a href="sms:5042644919?body=Hey%20Ryan%2C%20I%20just%20got%20my%20estimate%20and%20want%20to%20talk." style="background:#D97757; color:#fff; text-decoration:none; padding:13px 24px; border-radius:999px; font-size:14px; font-weight:600; display:inline-block;">Text Ryan now</a></td>

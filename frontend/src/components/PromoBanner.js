@@ -3,18 +3,16 @@ import { useLocation } from "react-router-dom";
 import { Flame, X } from "lucide-react";
 
 const STORAGE_KEY = "shh_promo_radiant_heat_dismissed_v1";
-const OPERATOR_PREFIXES = ["/admin", "/contractor"];
+const HIDDEN_PREFIXES = ["/admin", "/contractor", "/shop"];
 
 /**
- * PromoBanner — thin, dismissible top-of-page banner announcing the current
- * headline promotion. Sits above the Navbar so nothing else has to move.
- * Persists a "dismissed" flag in localStorage so it stays hidden after tap-X.
- * Hidden on operator routes (admin / contractor dashboards) so we don't push
- * a homeowner promo at professional users.
+ * PromoBanner — thin, dismissible top-of-page banner announcing the standing
+ * winter offer (free underfloor heating up to 88 sq ft on non-merch pages).
+ * Hidden on operator routes and /shop (merch excluded from promo).
  */
 export const PromoBanner = () => {
   const { pathname } = useLocation();
-  const isOperatorRoute = OPERATOR_PREFIXES.some((p) => pathname.startsWith(p));
+  const isHiddenRoute = HIDDEN_PREFIXES.some((p) => pathname.startsWith(p));
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -38,7 +36,7 @@ export const PromoBanner = () => {
   }, [visible]);
 
   if (!visible) return null;
-  if (isOperatorRoute) return null;
+  if (isHiddenRoute) return null;
 
   return (
     <div
@@ -51,17 +49,17 @@ export const PromoBanner = () => {
         <Flame className="w-4 h-4 flex-shrink-0 hidden sm:block" aria-hidden="true" />
         <p className="flex-1 text-[12px] sm:text-sm font-medium leading-snug text-center sm:text-left">
           <span className="font-bold uppercase tracking-wider mr-2 hidden sm:inline">
-            Signature offer:
+            Winter offer:
           </span>
           <span>
-            Every whole-bathroom renovation or whole-floor coating includes <strong>free underfloor heating — I buy the system and install it at no charge</strong>.
+            <strong>Free underfloor heating up to 88 sq ft</strong> with any whole-bathroom renovation or whole-floor coating.
           </span>{" "}
           <a
-            href="sms:5042644919?body=Hey%20Ryan%2C%20I%27d%20like%20to%20see%20if%20my%20bathroom%20qualifies%20for%20the%20radiant%20heated%20flooring%20included%20with%20the%20Signature%20package."
+            href="/book?project=Full%20bathroom%20transformation&notes=Interested%20in%20the%20free%20underfloor%20heating%20offer%20(up%20to%2088%20sq%20ft)."
             className="underline underline-offset-2 font-semibold whitespace-nowrap hover:text-white/90"
             data-testid="promo-banner-cta"
           >
-            See if your bathroom qualifies →
+            Book a free walkthrough →
           </a>
         </p>
         <button

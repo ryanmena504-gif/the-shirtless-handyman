@@ -31,10 +31,11 @@ BOOKING_WINDOW_DAYS = 60
 SAME_DAY_CUTOFF_HOURS = 2
 
 APPOINTMENT_TYPES = [
-    {"id": "walkthrough", "label": "Free in-home walkthrough",     "duration": 60},
-    {"id": "phone",       "label": "Phone consult",                "duration": 60},
-    {"id": "site_prep",   "label": "Site prep / measurements",     "duration": 60},
-    {"id": "project",     "label": "Project start (multi-day)",    "duration": 60},
+    {"id": "walkthrough",    "label": "Free in-home walkthrough",              "duration": 60},
+    {"id": "sample_dropoff", "label": "Sample board drop-off / GC site walk",  "duration": 60},
+    {"id": "phone",          "label": "Phone consult",                         "duration": 60},
+    {"id": "site_prep",      "label": "Site prep / measurements",              "duration": 60},
+    {"id": "project",        "label": "Project start (multi-day)",             "duration": 60},
 ]
 
 # America/Chicago (NOLA). Fixed CST/CDT offset — we return ISO strings with the

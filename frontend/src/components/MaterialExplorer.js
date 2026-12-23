@@ -65,7 +65,7 @@ const STYLE_MATERIALS = {
       finish: "Matte white solid surface",
       costPerSqFt: { low: 0, high: 0, unit: "$3,500 - $8,000" },
       specialty: "Bathroom",
-      description: "Sculptural deep soaking tub with ergonomic interior, clean lines, and premium matte finish for hotel-quality luxury.",
+      description: "Sculptural deep soaking tub with ergonomic interior, clean lines, and premium matte finish for spa-grade comfort.",
     },
     countertops: {
       name: "Teak Wood Vanity",
@@ -177,7 +177,7 @@ const STYLE_MATERIALS = {
       finish: "Stainless steel",
       costPerSqFt: { low: 0, high: 0, unit: "$3,000 - $12,000" },
       specialty: "Kitchen",
-      description: "Commercial-grade range with multiple burners and convection oven.",
+      description: "Pro-style range with multiple burners and convection oven.",
     },
     countertops: {
       name: "Waterfall Quartz Island",
