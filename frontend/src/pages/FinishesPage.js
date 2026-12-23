@@ -1,47 +1,15 @@
 import { Link } from "react-router-dom";
 import { Navbar } from "../components/Navbar";
 import { SeoHead } from "../components/SeoHead";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight, Calendar, MessageCircle, Flame } from "lucide-react";
+import { SIGNATURE_FINISHES, HEATED_FLOORS_OFFER_SHORT } from "../lib/contact";
+import { buildBookUrl, saveLeadContext } from "../lib/leadContext";
 
 const PAGE_URL = "https://www.theshirtlesshandyman.com/finishes";
 const PHONE_SMS =
   "sms:5042644919?body=Hey%20Ryan%2C%20I%20saw%20your%20finishes%20page%20and%20have%20a%20question.";
 
-/**
- * Finishes — the microcement / plaster finish gallery.
- * Every finish is mixed and hand-troweled on site by Ryan.
- * Names + descriptions match the "microcement mood" board Ryan picked.
- */
-const FINISHES = [
-  {
-    name: "French Quarter Alabaster",
-    category: "Warm mineral plaster",
-    description: "Smooth satin with subtle trowel movement.",
-    image: "/finishes/french-quarter-alabaster.jpg",
-    swatch: "#E9E1D3",
-  },
-  {
-    name: "Smoked Industrial Concrete",
-    category: "Microcement floor & wall",
-    description: "Deep tone variation, matte sealed, waterproof.",
-    image: "/finishes/smoked-industrial-concrete.jpg",
-    swatch: "#4B4B49",
-  },
-  {
-    name: "Garden District Terracotta",
-    category: "Warm earth lime wash",
-    description: "Velvety clay tone, breathable organic lime base.",
-    image: "/finishes/garden-district-terracotta.jpg",
-    swatch: "#C4704F",
-  },
-  {
-    name: "Warm Linen Wetroom Finish",
-    category: "Seamless waterproof microcement",
-    description: "Non-porous, mold-resistant, ideal for curb-less showers.",
-    image: "/finishes/warm-linen-wetroom.jpg",
-    swatch: "#D9CFC0",
-  },
-];
+const FINISHES = SIGNATURE_FINISHES;
 
 const FINISHES_SCHEMA = {
   "@context": "https://schema.org",
@@ -132,12 +100,22 @@ export default function FinishesPage() {
                   <p className="text-muted-foreground mb-5">
                     {finish.description}
                   </p>
-                  <Link
-                    to="/upload"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D97757] hover:text-[#C56545] transition-colors"
-                  >
-                    Request this finish <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  <div className="flex flex-wrap items-center gap-4">
+                    <Link
+                      to={buildBookUrl({ finishTone: finish.name, source: "finishes_page" })}
+                      onClick={() => saveLeadContext({ finishTone: finish.name, source: "finishes_page" })}
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D97757] hover:text-[#C56545] transition-colors"
+                      data-testid={`finish-book-${finish.id}`}
+                    >
+                      <Calendar className="w-4 h-4" /> Book walkthrough with this finish
+                    </Link>
+                    <Link
+                      to="/upload"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors"
+                    >
+                      Preview your room <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
                 </div>
               </article>
             ))}
@@ -190,23 +168,26 @@ export default function FinishesPage() {
         {/* CTA */}
         <section className="px-6 md:px-12 pb-20 md:pb-28">
           <div className="max-w-5xl mx-auto rounded-3xl bg-primary/5 border border-primary/20 p-10 md:p-14 text-center">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold text-[#D97757] bg-[#D97757]/10 border border-[#D97757]/25 rounded-full px-4 py-1.5 mb-5">
+              <Flame className="w-3.5 h-3.5" aria-hidden="true" />
+              {HEATED_FLOORS_OFFER_SHORT}
+            </p>
             <h2
               className="text-3xl md:text-4xl font-light tracking-tight mb-4 leading-tight"
               style={{ fontFamily: "'Fraunces', serif" }}
             >
-              Like one of these? Let&rsquo;s put it on your walls.
+              Like one of these? Let&rsquo;s bring the sample board to your house.
             </h2>
             <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-              Start a project and mention the finish by name — I&rsquo;ll bring
-              samples to your estimate.
+              Book a free on-site walkthrough and I&rsquo;ll bring physical samples — or forward our <Link to="/contractors" className="underline underline-offset-2 text-foreground font-medium">residential GC &amp; designer trade sheet</Link>.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               <Link
-                to="/upload"
+                to="/book"
                 className="inline-flex items-center gap-2 h-12 px-8 rounded-full bg-[#D97757] hover:bg-[#C56545] text-white font-semibold transition-colors"
                 data-testid="finishes-cta-start"
               >
-                Start a Project <ArrowRight className="w-4 h-4" />
+                Book a Free Site Visit <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href={PHONE_SMS}

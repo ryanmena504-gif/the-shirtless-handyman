@@ -11,7 +11,8 @@ import {
   ArrowRight, Calendar, Upload, ShieldCheck, Droplets, Layers, Clock,
   Sparkles, CheckCircle, MessageCircle, Phone, Wrench, Paintbrush, Award, Flame,
 } from "lucide-react";
-import { HEATED_FLOORS_OFFER_SHORT, scrollToQuoteForm } from "../lib/contact";
+import { HEATED_FLOORS_OFFER_SHORT, TRAVEL_POLICY_SHORT, scrollToQuoteForm } from "../lib/contact";
+import { buildBookUrl, saveLeadContext } from "../lib/leadContext";
 
 const PHONE = "504-264-4919";
 const TEL_LINK = "tel:+15042644919";
@@ -149,7 +150,11 @@ export default function LocalServicePage({ config }) {
                 asChild
                 className="h-13 px-7 rounded-full bg-white text-[#0E0E0E] font-semibold hover:bg-white/90"
               >
-                <Link to="/book" data-testid={`${slug}-cta-book`}>
+                <Link
+                  to={buildBookUrl({ projectType: defaultProjectType, source: `landing_${slug}` })}
+                  onClick={() => saveLeadContext({ projectType: defaultProjectType, source: `landing_${slug}` })}
+                  data-testid={`${slug}-cta-book`}
+                >
                   <Calendar className="w-4 h-4 mr-2" />
                   Book a site visit
                 </Link>
@@ -249,9 +254,8 @@ export default function LocalServicePage({ config }) {
                 ))}
               </div>
               <p className="text-sm text-muted-foreground mt-8 max-w-xl mx-auto">
-                Don't see your neighborhood? Text me at{" "}
-                <a href={TEL_LINK} className="underline underline-offset-2 text-foreground">{PHONE}</a>{" "}
-                — I travel for the right project.
+                {TRAVEL_POLICY_SHORT} Don&apos;t see your neighborhood? Text me at{" "}
+                <a href={TEL_LINK} className="underline underline-offset-2 text-foreground">{PHONE}</a>.
               </p>
             </div>
           </section>
@@ -428,7 +432,11 @@ export default function LocalServicePage({ config }) {
               asChild
               className="h-13 px-7 rounded-full bg-white text-[#0E0E0E] font-semibold hover:bg-white/90"
             >
-              <Link to="/book" data-testid={`${slug}-cta-final-book`}>
+              <Link
+                to={buildBookUrl({ projectType: defaultProjectType, source: `landing_${slug}_final` })}
+                onClick={() => saveLeadContext({ projectType: defaultProjectType, source: `landing_${slug}_final` })}
+                data-testid={`${slug}-cta-final-book`}
+              >
                 <Calendar className="w-4 h-4 mr-2" /> Book a site visit
               </Link>
             </Button>

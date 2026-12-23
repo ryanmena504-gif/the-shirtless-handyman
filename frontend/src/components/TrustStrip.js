@@ -8,12 +8,12 @@ import { UserCheck, ShieldCheck, Flame, CalendarCheck } from "lucide-react";
 export const TrustStrip = ({ variant = "dark" }) => {
   const isDark = variant === "dark";
   const items = [
-    // Every item here must be literally true. Do not add insurance, review
-    // counts, or ratings until they exist and can be verified.
-    { icon: UserCheck, label: "Owner-installed, start to finish" },
-    { icon: ShieldCheck, label: "Louisiana LLC · locally owned" },
-    { icon: CalendarCheck, label: "Free site visit + written quote" },
-    { icon: Flame, label: "Free heated floors with a full bathroom" },
+    // Every item here must be literally true. Do not add licensing, insurance,
+    // review counts, or warranties.
+    { icon: UserCheck, label: "New Orleans-based · owner-installed" },
+    { icon: ShieldCheck, label: "Residential homes, GCs & designers" },
+    { icon: CalendarCheck, label: "Free on-site estimate · 50/50 terms" },
+    { icon: Flame, label: "Free heated floors up to 88 sq ft" },
   ];
 
   return (

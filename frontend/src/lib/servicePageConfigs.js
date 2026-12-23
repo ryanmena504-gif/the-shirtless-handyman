@@ -21,7 +21,7 @@ const WATERPROOF_FAQ = {
 
 const HEATED_FAQ = {
   q: "Do I really get free heated floors?",
-  a: "Yes. Book a whole-bathroom renovation or a whole-floor coating and I buy and install the underfloor heating system at no charge. I'll confirm the details for your floor during the site visit.",
+  a: "Yes. Book a whole-bathroom renovation or a whole-floor coating and I supply and install underfloor heating up to 88 sq ft at no charge. I'll confirm the layout details during the free on-site estimate.",
 };
 
 const MOLD_FAQ = {
@@ -70,7 +70,7 @@ export const SERVICE_PAGE_CONFIGS = {
       MOLD_FAQ,
       WATERPROOF_FAQ,
       { q: "Can microcement go over my existing shower tile?", a: "Often, yes — after I inspect the tile assembly and confirm it's stable and not hiding water damage. If the tile or what's behind it is failing, I'll show you and we'll rebuild that part properly instead of covering a problem." },
-      { q: "How much does a microcement shower cost in New Orleans?", a: "Every job is quoted per project after a free site visit. Seamless showers start around $3,000, and most of my projects land between $3,000 and $10,000. The condition of the existing surfaces, the size, and the plumbing all move the number." },
+      { q: "How much does a microcement shower cost in New Orleans?", a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): shower floor redos run roughly $1,500–$3,000, seamless showers start around $3,000, and most residential projects land between $3,000 and $10,000. Exact pricing is always written after a free on-site estimate (50% deposit to start, 50% at completion)." },
       HEATED_FAQ,
     ],
   },
@@ -82,23 +82,23 @@ export const SERVICE_PAGE_CONFIGS = {
     city: "New Orleans",
     title: "Bathroom Remodel New Orleans | Seamless Microcement Bathrooms + Free Heated Floors — The Shirtless Handyman",
     description:
-      "Seamless microcement bathrooms in New Orleans, with showers on three-layer waterproofing and free underfloor heating. Book a site visit: 504-264-4919.",
+      "Seamless microcement bathrooms in New Orleans, with showers on three-layer waterproofing and free underfloor heating up to 88 sq ft. Book a free site visit: 504-264-4919.",
     oneLiner:
       "Gorgeous on top, overbuilt underneath: seamless microcement showers built on a three-layer waterproofing system most installers skip.",
     showWhyShowersDontLeak: true,
     eyebrow: "Bathroom Transformations · New Orleans, LA",
     h1: "A spa bathroom with no grout to scrub — and the heated floor is on me.",
     heroParagraph:
-      "Walls, floor, and shower wrapped in one continuous microcement surface, rebuilt with proper waterproofing for older New Orleans homes. Book a whole-bathroom renovation and I buy and install the underfloor heating for free.",
+      "Walls, floor, and shower wrapped in one continuous microcement surface, rebuilt with proper waterproofing for older New Orleans homes. Book a whole-bathroom renovation or whole-floor coating and I supply and install underfloor heating up to 88 sq ft at no charge.",
     heroImage: "/portfolio/microcement-bath-terracotta-floor.webp",
     ogImage: "https://www.theshirtlesshandyman.com/portfolio/microcement-bath-terracotta-floor.webp",
     primaryCta: "Get my free bathroom quote",
-    smsBody: "Hey Ryan, I'd like a quote on a full bathroom transformation (with the free heated floors).",
+    smsBody: "Hey Ryan, I'd like a quote on a full bathroom transformation (with the free heated floors up to 88 sq ft).",
     defaultProjectType: "Full bathroom transformation",
     priceLow: 6000,
     priceHigh: null,
     benefits: [
-      { icon: "Sparkles", title: "Free underfloor heating", body: "Every whole-bathroom renovation includes an underfloor heating system — I buy it and install it at no charge." },
+      { icon: "Sparkles", title: "Free underfloor heating (up to 88 sq ft)", body: "Every whole-bathroom renovation or whole-floor coating includes underfloor heating up to 88 sq ft — supplied and installed at no charge." },
       { icon: "Droplets", title: "One seamless shell", body: "Walls, floor, and shower in one continuous surface. No grout, no tile edges, no seams for water or mold to work into." },
       { icon: "ShieldCheck", title: "Waterproofing rebuilt properly", body: "Older NOLA bathrooms often hide soft subfloors and failed pans. I find it, show you, and rebuild it right before any finish goes on." },
       { icon: "Award", title: "One craftsman, one point of contact", body: "I quote it, I build it, I answer your texts. You always know who's in your house and what's happening next." },
@@ -106,17 +106,17 @@ export const SERVICE_PAGE_CONFIGS = {
     serviceAreas: AREAS,
     whereItShines: [
       "Primary bathrooms in older Uptown, Mid-City, and Garden District homes.",
-      "Dated tile bathrooms you want to feel like a boutique hotel.",
-      "Flips that need a wow-factor bathroom with no grout maintenance for buyers.",
-      "Designers and contractors who want a seamless finish without managing the trade.",
-      "Cold tile floors — fixed for good with the free heated floor.",
+      "Dated tile bathrooms you want to feel like a private spa.",
+      "Residential flips and turnovers that need a high-craft bathroom with zero grout upkeep.",
+      "Residential GCs, custom home builders, and designers who want a seamless finish without managing another crew.",
+      "Cold tile floors — fixed for good with free underfloor heating up to 88 sq ft.",
     ],
     faq: [
       HEATED_FAQ,
       WATERPROOF_FAQ,
-      { q: "What does a full bathroom transformation include?", a: "Typically walls, floor, and shower finished in seamless microcement, with selective demolition and a waterproofing rebuild where needed, niches, and fixture and lighting upgrades as scoped. Every scope is written out in your quote after the site visit." },
-      { q: "How much does a seamless bathroom remodel cost in New Orleans?", a: "It's quoted per project after a free site visit. Full seamless bathrooms start around $6,000, and most land between $6,000 and $10,000; larger and luxury bathrooms are quoted individually. They also come with free underfloor heating — I buy the system and install it at no charge. The final number depends on size, condition, plumbing, fixtures, and finish." },
-      { q: "How does the process work?", a: "Call or text, I come out for a site visit and look at everything (including what's behind the tile), you get a written quote, and a deposit locks your spot on the schedule." },
+      { q: "What does a full bathroom transformation include?", a: "Typically walls, floor, and shower finished in seamless microcement, with selective demolition and a waterproofing rebuild where needed, niches, and fixture and lighting upgrades as scoped. Every scope is written out in your quote after the free on-site estimate." },
+      { q: "How much does a seamless bathroom remodel cost in New Orleans?", a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): full seamless bathrooms start around $6,000, and most land between $6,000 and $10,000; larger custom residential bathrooms are quoted individually. Every whole-bathroom renovation or whole-floor coating includes free underfloor heating up to 88 sq ft. Exact pricing is written after a free on-site estimate (50% deposit upfront, 50% at completion)." },
+      { q: "How does the process work?", a: "Call or text, I come out for a free on-site estimate and inspect everything (including what's behind existing tile), you get a written quote, and a 50% deposit locks your spot on the schedule with 50% due at completion." },
     ],
   },
 
@@ -151,7 +151,7 @@ export const SERVICE_PAGE_CONFIGS = {
       "Powder rooms that should feel like a jewel box.",
       "Fireplace surrounds and chimney breasts.",
       "Entry halls and stairwells in older New Orleans homes.",
-      "Restaurant, salon, and boutique interiors.",
+      "Custom homes, residential remodels, and designer-led interiors.",
     ],
     faq: [
       { q: "What is Venetian plaster?", a: "A lime-based plaster applied by hand in thin layers and burnished with a steel trowel. The result has a marbled depth and soft sheen that paint can't reproduce." },
@@ -206,11 +206,11 @@ export const SERVICE_PAGE_CONFIGS = {
     city: "New Orleans",
     title: "Walk-in Shower Remodel New Orleans | Seamless, No Grout, No Mold — The Shirtless Handyman",
     description:
-      "Walk-in shower remodels in New Orleans. A three-layer waterproofing system, no grout, no seams, no mold. Free underfloor heating when the shower is part of a whole-bathroom renovation. Call 504-264-4919.",
+      "Walk-in shower remodels in New Orleans. A three-layer waterproofing system, no grout, no seams, no mold. Free underfloor heating up to 88 sq ft when the shower is part of a whole-bathroom renovation. Call 504-264-4919.",
     eyebrow: "Walk-in Showers · New Orleans, LA",
     h1: "A walk-in shower remodel with no grout lines and a real drain detail.",
     heroParagraph:
-      "I turn tiled stalls and tub surrounds into walk-in showers finished in seamless microcement. The pretty surface is the third layer. Under it: a substrate I repair and reinforce, then a waterproofing layer carried into the corners, the niche, and the drain and pan. No grout, no seams, and no joint for mold to occupy. If the walk-in is part of a whole-bathroom renovation, the underfloor heating is included.",
+      "I turn tiled stalls and tub surrounds into walk-in showers finished in seamless microcement. The pretty surface is the third layer. Under it: a substrate I repair and reinforce, then a waterproofing layer carried into the corners, the niche, and the drain and pan. No grout, no seams, and no joint for mold to occupy. If the walk-in is part of a whole-bathroom renovation, free underfloor heating up to 88 sq ft is included.",
     heroImage: "/portfolio/third-job.webp",
     ogImage: "https://www.theshirtlesshandyman.com/portfolio/third-job.webp",
     primaryCta: "Get my free walk-in quote",
@@ -220,20 +220,20 @@ export const SERVICE_PAGE_CONFIGS = {
       { icon: "Layers", title: "Three-layer waterproofing", body: "Reinforced base, waterproofing tied into the drain and pan, then sealed microcement. I explain each layer for your shower before you commit." },
       { icon: "Droplets", title: "No grout, no seams, no mold", body: "The walk-in is one continuous surface. Water doesn't have a grout line to sit in." },
       { icon: "ShieldCheck", title: "The pan is part of the conversation", body: "Ask about the drain and the pan. If the existing one has failed, I show you and we rebuild it instead of coating over it." },
-      { icon: "Flame", title: "Free heat with the whole bathroom", body: "A walk-in that's part of a whole-bathroom renovation includes underfloor heating, supplied and installed." },
+      { icon: "Flame", title: "Free heat up to 88 sq ft with the whole bath", body: "A walk-in that's part of a whole-bathroom renovation includes underfloor heating up to 88 sq ft, supplied and installed at no charge." },
     ],
     serviceAreas: AREAS,
     whereItShines: [
       "Tub-to-walk-in conversions in older New Orleans baths.",
       "Stalls where the grout is stained and the caulk has pulled away.",
       "Curbless showers when the floor can be sloped to the drain.",
-      "Whole-bathroom remodels that include the heated floor.",
+      "Whole-bathroom remodels that include the free heated floor (up to 88 sq ft).",
     ],
     faq: [
       { q: "What should I ask before a walk-in shower remodel?", a: "Ask how the shower is waterproofed, ask to see past work and the layers used, and ask about the drain and the pan. Those three tell you whether the person builds the wet zone or just coats it. I walk them on the site visit. Call or text 504-264-4919." },
       { q: "How is a walk-in shower waterproofed?", a: "Three layers. I fix and reinforce the substrate, install waterproofing through the wet zone and into the drain and pan, then trowel and seal the microcement. The finish has no grout and no seams." },
       { q: "Can a tub become a walk-in?", a: "Often, yes. It depends on the floor structure, the drain location, and whether the pan needs to be rebuilt. I look at that in person before I tell you it can." },
-      { q: "Do I get the free heated floor?", a: "When the walk-in is part of a whole-bathroom renovation, yes. I buy the underfloor heating system and install it at no charge. A shower-only remodel is scoped on its own." },
+      { q: "Do I get the free heated floor?", a: "When the walk-in is part of a whole-bathroom renovation or whole-floor coating, yes — I supply and install underfloor heating up to 88 sq ft at no charge. A shower-only remodel is scoped on its own." },
     ],
   },
   "tub-to-shower-conversion-new-orleans": {
@@ -249,7 +249,7 @@ export const SERVICE_PAGE_CONFIGS = {
     oneLiner:
       "Ryan Mena removes the tub and builds a walk-in shower with walls and floor finished in microcement: one continuous surface, no grout lines.",
     heroParagraph:
-      "A tub-to-shower conversion turns a bathtub into a walk-in shower. I take out the tub, prepare the space, build the shower with a waterproofing layer through the corners, niche, and drain, and hand-trowel microcement over the walls and floor. You get one seamless surface with no grout and no seams. I do the work myself. Plumbing changes are done by a licensed plumber and are separate, and glass enclosures and fixtures are not included.",
+      "A tub-to-shower conversion turns a bathtub into a walk-in shower. I take out the tub, prepare the space, build the shower with a waterproofing layer through the corners, niche, and drain, and hand-trowel microcement over the walls and floor. You get one seamless surface with no grout and no seams. I do the work myself. Plumbing changes are handled separately by a plumbing contractor, and glass enclosures and fixtures are not included.",
     heroImage: "/portfolio/wetroom-shower-niche.webp",
     ogImage: "https://www.theshirtlesshandyman.com/portfolio/wetroom-shower-niche.jpg",
     primaryCta: "Get my free tub-to-shower quote",
@@ -274,8 +274,8 @@ export const SERVICE_PAGE_CONFIGS = {
     faq: [
       { q: "What is a tub-to-shower conversion?", a: "It's a remodel that removes a bathtub and replaces it with a walk-in shower. I finish the shower walls and floor in microcement, a thin, hand-troweled coating that is seamless and has no grout lines." },
       { q: "Can I convert my tub to a walk-in shower?", a: "Often, yes. It depends on the floor structure, the drain location, and whether the pan needs to be rebuilt. I look at that in person at a free site visit before I tell you it can." },
-      { q: "How long does a tub-to-shower conversion take?", a: "Most single-bathroom microcement installs take 2–5 working days, including cure time between coats. Plumbing changes, if needed, are handled by a licensed plumber and can add time. I'll give you a timeline for your bathroom after the site visit." },
-      { q: "Is the plumbing included?", a: "No. Plumbing changes are done by a licensed plumber and are separate. Glass enclosures and fixtures are not included either. Your written quote spells out exactly what is and isn't included." },
+      { q: "How long does a tub-to-shower conversion take?", a: "Most single-bathroom microcement installs run 2 to 5 working days, including cure time between coats. Plumbing changes, if needed, are handled separately by a plumbing contractor and can add time. I confirm the expected window for your bathroom after the free on-site estimate." },
+      { q: "Is the plumbing included?", a: "No. Plumbing changes are handled separately by a plumbing contractor. Glass enclosures and fixtures are not included either. Your written quote spells out exactly what is and isn't included." },
       { q: "Is a microcement shower waterproof?", a: "The waterproofing comes from the system underneath and the sealer on top. I build the wet zone with a waterproofing layer, detail the corners, niche, and drain, and then seal the microcement." },
       { q: "Do you serve my area?", a: "I work across the New Orleans metro, including Metairie, Kenner, Harahan, Gretna, Harvey, and Chalmette, plus the Northshore: Slidell, Mandeville, Covington, and Madisonville." },
       { q: "How do I get a quote?", a: "Call or text Ryan at 504-264-4919, use the form on this page, or book a free site visit at theshirtlesshandyman.com/book. Ryan replies the same day, Monday to Friday, 9 am to 5 pm Central, and you get a written quote after the site visit." },

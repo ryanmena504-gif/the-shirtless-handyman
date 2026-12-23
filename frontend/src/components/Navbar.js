@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { label: "Finishes", to: "/finishes", testid: "nav-finishes" },
   { label: "Process", to: "/#how-it-works", testid: "nav-process" },
   { label: "Pricing", to: "/#pricing", testid: "nav-pricing" },
+  { label: "Contractors", to: "/contractors", testid: "nav-contractors" },
   { label: "About", to: "/about", testid: "nav-about" },
   { label: "FAQ", to: "/faq", testid: "nav-faq" },
   { label: "Shop", to: "/shop", testid: "nav-shop" },

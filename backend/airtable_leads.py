@@ -91,6 +91,12 @@ def build_fields(payload: dict) -> dict:
     lines = [f"WEBSITE LEAD — {payload.get('lead_source') or 'Website form'}"]
     if payload.get("project_type"):
         lines.append(f"Project: {payload['project_type']}")
+    if payload.get("budget"):
+        lines.append(f"Rough estimate / budget: {payload['budget']}")
+    if payload.get("booking_slot"):
+        lines.append(f"Booked slot: {payload['booking_slot']}")
+    elif payload.get("timeline"):
+        lines.append(f"Timeline: {payload['timeline']}")
     if payload.get("project_address"):
         lines.append(f"ZIP / address: {payload['project_address']}")
     if phone:

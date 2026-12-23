@@ -65,11 +65,11 @@ export const WATERPROOF_STEPS = [
 export const HOME_FAQ = [
   {
     q: "Who is The Shirtless Handyman?",
-    a: "The Shirtless Handyman is an owner-operated surface-finishing business in New Orleans, Louisiana, run by Ryan Mena. Ryan installs microcement, Venetian plaster, tadelakt, and rockscape walls himself, with no subcontractors.",
+    a: "The Shirtless Handyman is a New Orleans-based, owner-operated residential seamless-surface studio run by Ryan Mena. I personally install microcement, Venetian plaster, tadelakt, and rockscape walls for homeowners, residential GCs, custom home builders, remodelers, designers, and residential property managers — no subcontractors.",
   },
   {
     q: "What is microcement, exactly?",
-    a: "A thin, cement-based coating hand-troweled in layers and sealed. It covers showers, floors, walls, and counters as one continuous surface — the look of polished concrete or stone with no tiles and no grout lines.",
+    a: "A thin, cement-based coating hand-troweled in layers and sealed. It covers showers, floors, walls, and counters as one continuous flat surface — the look of smooth architectural concrete or stone with no tiles, no heavy texture, and no grout lines.",
   },
   {
     q: "Will mold grow on it?",
@@ -81,34 +81,34 @@ export const HOME_FAQ = [
   },
   {
     q: "Can it go over my existing tile?",
-    a: "Often, yes — once I've inspected it and confirmed it's solid. If the tile or what's behind it is failing, I'll show you and we'll fix that properly instead of covering a problem.",
+    a: "Often, yes — once I've inspected the base and confirmed the existing tile is sound. If the tile or what's behind it is failing, I'll show you and we'll fix that properly instead of covering a problem.",
   },
   {
-    q: "What is Venetian plaster?",
-    a: "Venetian plaster is a hand-troweled, lime-based plaster that's burnished to a smooth, stone-like sheen. It's used on interior walls and ceilings for depth and a polished look, and it's one of the finishes Ryan installs alongside microcement.",
+    q: "What finishes do you offer?",
+    a: "My four core flat architectural finishes are French Quarter Alabaster, Smoked Industrial Concrete, Garden District Terracotta, and Warm Linen Wetroom Finish — smooth, hand-troweled looks with no heavy texture. I also mix custom tones on site and can bring physical sample boards to your walkthrough.",
   },
   {
     q: "How long does a microcement bathroom take?",
-    a: "A typical single-bathroom microcement install takes 2–5 working days, including cure time between coats. The room is back in service within 48 hours of the final seal, and the rest of the house stays livable during the work.",
+    a: "A typical single-bathroom microcement install runs 2 to 5 working days, including cure time between coats (exact schedule confirmed per job after the site visit). The rest of the house stays livable during the work.",
   },
   {
     q: "How do I get a quote?",
-    a: "Call or text Ryan at 504-264-4919, send the form on this page, or book a free site visit at theshirtlesshandyman.com/book. Ryan replies the same day, Monday to Friday, 9 am to 5 pm Central, and you get a written quote after the site visit.",
+    a: "Call or text me at 504-264-4919, send the form on this page, or book a free on-site walkthrough at theshirtlesshandyman.com/book. I reply the same day, Monday to Friday, 9 am to 5 pm Central, and write an exact quote only after seeing the space in person.",
   },
   {
-    q: "What does it cost?",
-    a: "Every job is priced individually after a free site visit, because the condition of what's there changes the work. You'll get a written quote with the scope spelled out before you commit to anything.",
+    q: "What does it cost and what are the payment terms?",
+    a: "Minimum job size is $1,500, and most residential projects land in the rough pre-visit ballpark of $3,000–$10,000 (with no upper ceiling on larger custom scopes). Exact pricing is always written after a free on-site estimate. Payment terms are 50% deposit upfront before work starts and 50% due at completion.",
   },
   {
     q: "Do I really get free heated floors?",
-    a: "Yes. Book a whole-bathroom renovation or a whole-floor coating and I buy and install the underfloor heating system at no charge.",
+    a: "Yes. With any whole-bathroom renovation or whole-floor coating, I supply and install underfloor heating up to 88 sq ft at no charge.",
   },
   {
-    q: "Where do you work?",
-    a: "The New Orleans metro — including Metairie, Kenner, Harahan, the Westbank, and St. Bernard — plus the Northshore: Mandeville, Covington, Madisonville, and Slidell.",
+    q: "Where do you work and do you charge for travel?",
+    a: "I'm New Orleans-based (Orleans Parish) and travel free within roughly 1 hour — covering New Orleans, Metairie, Kenner, Harahan, Gretna, the Westbank, St. Bernard, and the Northshore (Mandeville, Covington, Madisonville, Slidell). Beyond ~1 hour, the customer covers vehicle fuel.",
   },
   {
     q: "How does it work from first call to finished?",
-    a: "Call, text, or send the form. I come out for a site visit, you get a written quote, and a deposit locks in your dates. I do the work myself, start to finish.",
+    a: "Call, text, or send the form. I come out for a free on-site estimate, write up the exact scope and price, and a 50% deposit locks your spot on the schedule, with the remaining 50% due at completion. I do the work myself, start to finish.",
   },
 ];

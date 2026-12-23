@@ -845,16 +845,35 @@ class QuickLead(BaseModel):
     email: str = ""
     zip_code: str = ""
     project_type: str = ""
+    project_description: str = ""
+    notes: str = ""
+    budget: str = ""
+    timeline: str = ""
+    finish_tone: str = ""
     source: str = "hero_form"
 
 
 @api_router.post("/leads/quick")
 async def create_quick_lead(data: QuickLead):
-    """Lightweight lead capture for hero form / exit-intent modal / sticky CTA /
+    """Lightweight lead capture for hero form / calculator / contractors intake /
     Studio email-gate. Requires name + (phone OR email)."""
     if not data.name.strip() or (not data.phone.strip() and not data.email.strip()):
         raise HTTPException(status_code=400, detail="Name and either phone or email are required")
     lead_id = str(uuid.uuid4())
+    note_parts = []
+    desc_clean = (data.project_description or "").strip()
+    notes_clean = (data.notes or "").strip()
+    finish_clean = (data.finish_tone or "").strip()
+    budget_clean = (data.budget or "").strip()
+    timeline_clean = (data.timeline or "").strip()
+    if desc_clean:
+        note_parts.append(desc_clean)
+    if notes_clean and notes_clean != desc_clean:
+        note_parts.append(notes_clean)
+    if finish_clean and finish_clean.lower() not in " ".join(note_parts).lower():
+        note_parts.append(f"Finish: {finish_clean}")
+    combined_notes = " | ".join(note_parts)[:1000]
+
     lead = {
         "id": lead_id,
         "name": data.name.strip(),
@@ -862,8 +881,10 @@ async def create_quick_lead(data: QuickLead):
         "email": data.email.strip(),
         "zip_code": data.zip_code.strip(),
         "project_type": data.project_type.strip(),
-        "project_description": "",
-        "selected_design_style": "",
+        "project_description": combined_notes,
+        "budget": budget_clean,
+        "timeline": timeline_clean,
+        "selected_design_style": finish_clean,
         "room_photo": "",
         "project_id": None,
         "contractor_id": None,
@@ -875,9 +896,15 @@ async def create_quick_lead(data: QuickLead):
     lead_clean = {k: v for k, v in lead.items() if k != "_id"}
     asyncio.create_task(notify_new_lead(lead_clean))
     asyncio.create_task(followup_service.schedule_followups(db, lead_clean))
-    # Forward to Make/Airtable webhook (fire-and-forget)
+    # Forward to Make/Airtable/OpenBot webhooks (fire-and-forget)
     source_map = {
         "hero_form": "Website Quick Form (Hero)",
+        "closing_cta": "Website Quick Form (Closing CTA)",
+        "faq_page": "Website Quick Form (FAQ)",
+        "about_page": "Website Quick Form (About)",
+        "finishes_page": "Website Quick Form (Finishes)",
+        "contractors_sample_board": "Contractor Sample Board Request",
+        "contractors_intake": "Contractor Partner Inquiry",
         "email_capture": "Website Email Capture (Studio)",
         "exit_intent": "Website Exit Intent",
         "sticky_cta": "Website Sticky CTA",
@@ -902,10 +929,13 @@ async def create_quick_lead(data: QuickLead):
         email=lead_clean.get("email", ""),
         project_address=lead_clean.get("zip_code", ""),
         project_type=lead_clean.get("project_type", ""),
+        budget=budget_clean,
+        timeline=timeline_clean,
+        notes=combined_notes,
         lead_id=lead_id,
         source_endpoint="POST /api/leads/quick",
     ))
-    return {"id": lead_id, "status": "new", "message": "Got it — Ryan will reach out within 1 hour."}
+    return {"id": lead_id, "status": "new", "message": "Got it — Ryan will text you back same day (Mon–Fri)."}
 
 
 # =========================================================================
@@ -1020,8 +1050,10 @@ class BookingRequest(BaseModel):
     preferred_date: str = ""  # legacy free-text date (kept for chat quick-book)
     preferred_time: str = ""  # legacy free-text time
     slot_iso: str = ""        # NEW: canonical ISO slot for the /book calendar
-    appointment_type: str = ""  # walkthrough | phone | site_prep | project
+    appointment_type: str = ""  # walkthrough | sample_dropoff | phone | site_prep | project
     project_type: str = ""
+    finish_tone: str = ""
+    budget: str = ""
     notes: str = ""
     zip_code: str = ""
     session_id: str = ""
@@ -1064,6 +1096,18 @@ async def create_booking(data: BookingRequest):
         if not pref_date or not pref_time:
             raise HTTPException(status_code=400, detail="Name, phone, and either a slot or preferred date+time are required")
 
+    finish_tone = (data.finish_tone or "").strip()
+    budget_val = (data.budget or "").strip()
+    raw_notes = (data.notes or "").strip()
+    note_chunks = []
+    if finish_tone and finish_tone.lower() not in raw_notes.lower():
+        note_chunks.append(f"Finish: {finish_tone}")
+    if budget_val and budget_val.lower() not in raw_notes.lower():
+        note_chunks.append(f"Rough estimate: {budget_val}")
+    if raw_notes:
+        note_chunks.append(raw_notes)
+    combined_booking_notes = " | ".join(note_chunks)[:800]
+
     booking = {
         "id": str(uuid.uuid4()),
         "name": name,
@@ -1076,7 +1120,9 @@ async def create_booking(data: BookingRequest):
         "type_label": (appointment_type or "walkthrough").replace("_", " ").title(),
         "appointment_type": appointment_type or "walkthrough",
         "project_type": (data.project_type or "").strip(),
-        "notes": (data.notes or "").strip()[:500],
+        "finish_tone": finish_tone,
+        "budget": budget_val,
+        "notes": combined_booking_notes,
         "zip_code": (data.zip_code or "").strip(),
         "session_id": (data.session_id or "").strip(),
         "status": "confirmed",
@@ -1094,7 +1140,8 @@ async def create_booking(data: BookingRequest):
         "zip_code": booking["zip_code"],
         "project_type": booking["project_type"] or "Booked consultation",
         "project_description": f"📅 BOOKED: {pref_date} {pref_time} — {booking['notes']}".strip(),
-        "selected_design_style": "",
+        "selected_design_style": finish_tone,
+        "budget": budget_val,
         "room_photo": "",
         "project_id": None,
         "contractor_id": None,
@@ -1189,6 +1236,7 @@ async def create_booking(data: BookingRequest):
         email=booking["email"],
         project_address=booking["zip_code"],
         project_type=booking["project_type"] or booking["appointment_type"] or "Booked consultation",
+        budget=booking["budget"],
         timeline=f"{pref_date} {pref_time}".strip(),
         notes=booking["notes"],
         lead_id=booking["id"],
@@ -1636,8 +1684,8 @@ def _get_seed_contractors():
     nola_zips = ["701", "700", "70112", "70113", "70114", "70115", "70116", "70117", "70118", "70119", "70130"]
     configs = [
         {"email": "info@seamlessbathrooms.com", "company_name": "Seamless Bathrooms LLC", "specialties": ["Seamless Bathrooms", "Microcement", "Bathroom", "Shower", "Tile"], "service_zips": nola_zips + ["70124", "70125"], "phone": "(504) 555-0001", "description": "New Orleans' premier seamless bathroom specialists. We transform bathrooms with microcement, luxury tile, and modern spa designs. Grout-free, waterproof, stunning results.", "lat": 29.9546, "lng": -90.0701, "rating": 4.9, "reviews": 247},
-        {"email": "info@crescentcityreno.com", "company_name": "Crescent City General Contractors", "specialties": ["General Contractor", "Kitchen", "Remodeling", "Bathroom"], "service_zips": nola_zips, "phone": "(504) 555-0101", "description": "Full-service general contracting for kitchen remodels, additions, and whole-home renovations. Licensed and insured in Louisiana.", "lat": 29.9520, "lng": -90.0750, "rating": 4.8, "reviews": 184},
-        {"email": "info@nolaepoxypros.com", "company_name": "NOLA Epoxy Pros", "specialties": ["Epoxy Flooring", "Garage", "Concrete", "Industrial Flooring"], "service_zips": ["701", "700", "70112", "70113", "70114", "70115", "70124", "70125", "70126", "70131"], "phone": "(504) 555-0202", "description": "Professional epoxy floor coatings for garages, workshops, and commercial spaces. Metallic finishes, chip systems, and industrial-grade solutions.", "lat": 29.9369, "lng": -90.0332, "rating": 4.7, "reviews": 112},
+        {"email": "info@crescentcityreno.com", "company_name": "Crescent City General Contractors", "specialties": ["General Contractor", "Kitchen", "Remodeling", "Bathroom"], "service_zips": nola_zips, "phone": "(504) 555-0101", "description": "Full-service residential general contracting for kitchen remodels, additions, and whole-home renovations in Greater New Orleans.", "lat": 29.9520, "lng": -90.0750, "rating": 4.8, "reviews": 184},
+        {"email": "info@nolaepoxypros.com", "company_name": "NOLA Epoxy Pros", "specialties": ["Epoxy Flooring", "Garage", "Concrete", "Residential Flooring"], "service_zips": ["701", "700", "70112", "70113", "70114", "70115", "70124", "70125", "70126", "70131"], "phone": "(504) 555-0202", "description": "Residential epoxy floor coatings for garages, workshops, and patios. Metallic finishes and seamless systems.", "lat": 29.9369, "lng": -90.0332, "rating": 4.7, "reviews": 112},
         {"email": "info@bigeasylandscaping.com", "company_name": "Big Easy Landscaping & Hardscape", "specialties": ["Landscaping", "Hardscape", "Concrete", "Patio", "Outdoor"], "service_zips": ["701", "700", "70116", "70117", "70118", "70119", "70124", "70127", "70128"], "phone": "(504) 555-0303", "description": "Complete outdoor living transformations - patios, pool decks, outdoor kitchens, landscaping, and decorative concrete. Built for New Orleans climate.", "lat": 29.9624, "lng": -90.0586, "rating": 4.6, "reviews": 156},
         {"email": "info@gardendistrict.com", "company_name": "Garden District Pool & Patio", "specialties": ["Pool", "Concrete", "Landscaping", "Outdoor", "Pool Deck"], "service_zips": ["701", "700", "70115", "70118", "70125", "70130", "70113"], "phone": "(504) 555-0404", "description": "Luxury pool decks, patios, and outdoor living spaces in the Garden District and Uptown. Travertine, pavers, and custom concrete designs.", "lat": 29.9260, "lng": -90.1004, "rating": 4.8, "reviews": 143},
         {"email": "info@bayouremodelingco.com", "company_name": "Bayou Remodeling Co.", "specialties": ["General Contractor", "Kitchen", "Bathroom", "Remodeling"], "service_zips": ["701", "700", "70112", "70114", "70126", "70127", "70128", "70131", "70148"], "phone": "(504) 555-0505", "description": "From Lakeview to the Westbank, quality kitchen and bath remodels across Greater New Orleans. 20+ years experience.", "lat": 30.0037, "lng": -90.1084, "rating": 4.5, "reviews": 98},

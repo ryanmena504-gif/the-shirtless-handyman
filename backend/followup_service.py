@@ -4,7 +4,7 @@ Lead follow-up sequence — 3 emails over 5 days for any lead that gave an email
 Schedule (relative to lead creation):
   Day 1 (+24h)  — "Did you try the Studio yet?" gentle nudge
   Day 3 (+72h)  — "Real NOLA project we just finished" social proof
-  Day 5 (+120h) — "If now isn't the right time…" soft close + 5% offer
+  Day 5 (+120h) — "If now isn't the right time…" soft close + free on-site estimate & winter heated-floor reminder
 
 Mechanism: each lead with an email gets 3 rows inserted into `lead_followups`.
 A background polling task in server.py runs every 5 min, picks rows where
@@ -79,7 +79,7 @@ def _build_day3(name: str, unsub_url: str) -> dict:
 </td></tr>
 <tr><td style="padding:28px 32px;font-size:15px;line-height:1.6;">
 <p style="margin:0 0 14px 0;">Wanted to share what we wrapped up this week — a microcement walk-in shower in a Lakeview shotgun.</p>
-<p style="margin:0 0 14px 0;">The homeowners had 90s tile with cracked grout that kept growing mold every summer. We bonded microcement directly to the existing tile (no demolition), color-tinted it to a warm bone, and sealed it in two coats. Six days, start to finish. No more grout to scrub. One continuous waterproof shell.</p>
+<p style="margin:0 0 14px 0;">The homeowners had 90s tile with cracked grout that kept growing mold every summer. After inspecting the base to confirm it was solid, I bonded seamless microcement directly over the sound tile, finished it in a warm flat tone, and sealed it cleanly. Typical 2 to 5 day finish window — no more grout to scrub.</p>
 <p style="margin:0 0 14px 0;">If you've been on the fence because demolition felt overwhelming — this is what makes microcement different. Most of my NOLA jobs don't lose a single tile.</p>
 <p style="margin:0 0 14px 0;">You can see the full portfolio here: <a href="https://theshirtlesshandyman.com/portfolio" style="color:#D97757;font-weight:600;text-decoration:none;">theshirtlesshandyman.com/portfolio</a>.</p>
 <table cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;"><tr>
@@ -100,18 +100,18 @@ def _build_day5(name: str, unsub_url: str) -> dict:
 </td></tr>
 <tr><td style="padding:28px 32px;font-size:15px;line-height:1.6;">
 <p style="margin:0 0 14px 0;">Last note from me, promise. I know renovation timing is rarely simple — budgets, schedules, family — so I never want to push.</p>
-<p style="margin:0 0 14px 0;">If you're still kicking the idea around, here are two small things that might help:</p>
+<p style="margin:0 0 14px 0;">If you're still kicking the idea around, here are two things that stay on the table:</p>
 <ul style="margin:0 0 14px 18px;padding:0;font-size:15px;line-height:1.6;">
-  <li><strong>Lock in 2026 pricing:</strong> book a quote this month and I'll honor today's rate for an install up to 90 days out.</li>
-  <li><strong>5% off your final invoice</strong> if you mention this email when you book.</li>
+  <li><strong>Free on-site estimate:</strong> I come inspect the space in person and write a clear scope before you commit to anything ($1,500 minimum job size; 50% deposit to start, 50% at completion).</li>
+  <li><strong>Free underfloor heating up to 88 sq ft</strong> with any whole-bathroom renovation or whole-floor coating.</li>
 </ul>
 <p style="margin:0 0 14px 0;">Otherwise, no hard feelings — I'll stop sending these emails. If your timing shifts later this year, you know where to find me.</p>
 <table cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;"><tr>
-<td style="padding-right:8px;"><a href="sms:5042644919?body=Hey%20Ryan%2C%20locking%20in%20the%205%25%20off%20from%20your%20email." style="background:#D97757;color:#fff;text-decoration:none;padding:12px 24px;border-radius:999px;font-size:14px;font-weight:600;display:inline-block;">Lock in the 5% off</a></td>
+<td style="padding-right:8px;"><a href="https://www.theshirtlesshandyman.com/book" style="background:#D97757;color:#fff;text-decoration:none;padding:12px 24px;border-radius:999px;font-size:14px;font-weight:600;display:inline-block;">Book a free site visit</a></td>
 <td><a href="tel:5042644919" style="background:#1A3C34;color:#fff;text-decoration:none;padding:12px 24px;border-radius:999px;font-size:14px;font-weight:600;display:inline-block;">Call 504-264-4919</a></td>
 </tr></table></td></tr>"""
     return {
-        "subject": f"Final note from Ryan — and a small offer, {first}",
+        "subject": f"Final note from Ryan — free site visit anytime, {first}",
         "html": _email_shell(body, unsub_url),
     }
 

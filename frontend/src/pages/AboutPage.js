@@ -64,8 +64,8 @@ const VALUES = [
   },
   {
     icon: MapPin,
-    title: "Born in NOLA, built for NOLA",
-    body: "I grew up here. I know what humidity does to grout. I know which slab foundations are tricky. I know why your great-aunt's bathroom in Carrollton still has the same tile from 1987 and exactly why it's failing now.",
+    title: "New Orleans-based, built for NOLA",
+    body: "Orleans Parish-based and raised here. I know what humidity does to grout and which older subfloors need attention. Free travel within ~1 hour of New Orleans (customer covers vehicle fuel beyond).",
   },
   {
     icon: Award,
@@ -107,8 +107,8 @@ export default function AboutPage() {
               <span className="italic">Done right.</span>
             </h1>
             <p className="text-base md:text-lg text-white/65 max-w-2xl leading-relaxed">
-              I'm not a franchise. I'm not a brokerage. I'm not 16 sub-contractors in a trenchcoat.
-              I'm one craftsman in New Orleans who got tired of installing tile and started doing something better.
+              I&apos;m not a franchise. I&apos;m not a brokerage. I&apos;m not 16 sub-contractors in a trenchcoat.
+              I&apos;m a New Orleans-based (Orleans Parish) craftsman who got tired of watching tile grout fail and built a residential seamless-surface studio for homeowners, GCs, custom home builders, remodelers, designers, and residential property managers.
             </p>
           </div>
         </section>

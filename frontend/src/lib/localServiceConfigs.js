@@ -33,8 +33,8 @@ export const LOCAL_SERVICE_CONFIGS = {
     benefits: [
       { icon: "Droplets", title: "100% Waterproof", body: "Sealed microcement has zero seams or grout — no path for water to enter. Built for NOLA wet zones, humidity, and decades of use." },
       { icon: "Layers", title: "Installs Over Existing Tile", body: "We bond directly to your existing shower tile, floor, or walls. No demolition, no debris, no dumpster in your driveway." },
-      { icon: "Clock", title: "Done in 2–5 Days", body: "Most single-room microcement installs complete in under a week — versus 3–4 weeks for a comparable tile renovation." },
-      { icon: "ShieldCheck", title: "10+ Year Lifespan", body: "Properly sealed microcement outlasts grout-based finishes by decades. No re-caulking, no scrubbing black grout lines." },
+      { icon: "Clock", title: "Typical 2 to 5 Day Window", body: "Most single-room residential microcement installs run 2 to 5 working days (confirmed per job after the site visit) — much faster than a full tile tear-out." },
+      { icon: "ShieldCheck", title: "Built to Outlast Grout", body: "Sealed microcement eliminates the porous grout joints where mold starts. No re-grouting, no scrubbing black lines." },
     ],
     serviceAreas: NOLA_AREAS,
     whereItShines: [
@@ -47,7 +47,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     ],
     faq: [
       { q: "Who installs microcement in New Orleans?", a: "The Shirtless Handyman, run by Ryan Mena, specializes in microcement installation across Greater New Orleans — including Metairie, Gretna, Harvey, Lakeview, Uptown, Mid-City, Marigny, Algiers, and the Westbank." },
-      { q: "How much does microcement cost per square foot in New Orleans?", a: "Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish." },
+      { q: "How much does microcement cost per square foot in New Orleans?", a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): most residential projects land between $3,000 and $10,000, and exact pricing is always written after a free on-site estimate. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 (most $6,000–$10,000) and include free underfloor heating up to 88 sq ft. Venetian plaster and feature walls start around $3,000. Terms are 50% deposit to start and 50% at completion." },
       { q: "Can microcement be installed over existing tile in a New Orleans shower?", a: "Microcement can often be installed over existing tile after the tile assembly is inspected, cleaned, prepared, and confirmed to be stable. Qualifying overlay projects may require little or no demolition. When the underlying tile is failing or the waterproofing needs to be rebuilt, the project becomes a full-bathroom rebuild instead of an overlay." },
       { q: "Is microcement a good choice for New Orleans humidity?", a: "Microcement is fully waterproof when properly sealed and is widely used in wet zones including showers, pool decks, and exterior surfaces. Its sealed, jointless surface makes it especially well-suited to high-humidity climates like New Orleans, where grout is prone to mold and failure." },
     ],
@@ -76,9 +76,9 @@ export const LOCAL_SERVICE_CONFIGS = {
     priceLow: 3000,
     benefits: [
       { icon: "Award", title: "The Installer Touches Every Job", body: "I install every microcement project personally — same hands from estimate to final seal. No 'we'll send a crew.' No language-barrier subs. You get one accountable craftsman." },
-      { icon: "ShieldCheck", title: "Louisiana LLC, NOLA-Based", body: "The Shirtless Handyman LLC is a registered Louisiana business, owner-operated out of New Orleans. Local references, local accountability. No national franchise pulling permits from Texas." },
-      { icon: "Layers", title: "Real Microcement, Real Portfolio", body: "Italian microcement systems — not paint, not faux, not a knock-off. Ask to see in-person samples and references in your zip code before you commit a dollar." },
-      { icon: "Clock", title: "Quote in 24 Hours, Install in 2–3 Weeks", body: "Quotes go out same-day or next-morning. Most New Orleans microcement installs are booked within 2–3 weeks of approval — much faster than the typical contractor pipeline." },
+      { icon: "ShieldCheck", title: "New Orleans-Based & Accountable", body: "The Shirtless Handyman LLC is an Orleans Parish-based, owner-operated residential studio. Free travel within ~1 hour of New Orleans (customer covers vehicle fuel beyond)." },
+      { icon: "Layers", title: "Real Microcement & Sample Boards", body: "Proven European microcement systems — not paint or faux coatings. See physical sample boards in French Quarter Alabaster, Smoked Industrial Concrete, Garden District Terracotta, and Warm Linen Wetroom Finish before you commit." },
+      { icon: "Clock", title: "Fast Written Quotes, 2–5 Day Windows", body: "Free on-site estimates with written scopes. Typical single-bathroom installs run 2 to 5 working days (exact start dates confirmed per job after deposit)." },
     ],
     serviceAreas: NOLA_AREAS,
     whereItShines: [
@@ -92,7 +92,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     faq: [
       { q: "Who is the best microcement installer in New Orleans?", a: "I'm biased, but here's the test: any installer worth hiring should (1) show you in-person samples — not just photos — (2) name the exact microcement system they use (I use Italian-imported systems, not generic concrete overlay), (3) provide local NOLA references you can call, and (4) personally install the work — not subcontract it. The Shirtless Handyman, run by Ryan Mena, meets all four. Text 504-264-4919 for samples and references." },
       { q: "What should I ask a microcement installer before hiring them?", a: "Five questions: 'Will you personally install this or is it a subcontractor?', 'What microcement system and brand do you use?', 'Can I see a finished project in person in my zip code?', 'How do you prep over existing tile or substrate?', and 'How is the shower waterproofed, including the drain and the pan?' If an installer dodges any of these, walk away." },
-      { q: "How much do microcement installers charge in New Orleans?", a: "Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish." },
+      { q: "How much do microcement installers charge in New Orleans?", a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): most residential projects land between $3,000 and $10,000, and exact pricing is always written after a free on-site estimate. Seamless showers start around $3,000. Full seamless bathrooms start around $6,000 (most $6,000–$10,000) and include free underfloor heating up to 88 sq ft. Venetian plaster and feature walls start around $3,000. Payment terms are 50% deposit to start and 50% at completion." },
       { q: "What should I ask about waterproofing before hiring a microcement installer in New Orleans?", a: "Ask how the shower is waterproofed, ask to see past work and the layers used, and ask about the drain and the pan. I walk through those on a site visit — what's under the finish, how the corners, niche, and drain are detailed, and what I do if the existing pan has failed — and you can look at finished showers before you commit to anything. Call or text 504-264-4919." },
       { q: "How long does a microcement installation take in New Orleans?", a: "Most single-bathroom microcement installs in New Orleans take 2–5 working days, with cure time between layers. I schedule around your life — you can keep using the rest of the house while I work, and the room is back in service within 48 hours of the final seal." },
       { q: "Can you install microcement over existing tile in a New Orleans home?", a: "Microcement can often be installed over existing tile after the tile assembly is inspected, cleaned, prepared, and confirmed to be stable. Qualifying overlay projects may require little or no demolition. Prep typically includes mechanical scarification and a bonding primer. When the underlying tile is unstable or waterproofing needs to be rebuilt, the project becomes a full-bathroom rebuild instead of an overlay." },
@@ -121,10 +121,10 @@ export const LOCAL_SERVICE_CONFIGS = {
     benefits: [
       { icon: "Droplets", title: "Built for slab-on-grade homes", body: "Most Metairie homes sit on a concrete slab — the perfect substrate for microcement. We bond directly with zero subfloor work." },
       { icon: "Layers", title: "Installs Over Existing Tile", body: "Keep your current bathroom intact. We bond microcement directly to the tile — no demolition, no debris in your driveway." },
-      { icon: "Clock", title: "Done in 2–5 Days", body: "Most Metairie bathroom installs complete in under a week versus 3–4 weeks for full tile replacement." },
-      { icon: "ShieldCheck", title: "10+ Year Lifespan", body: "Sealed microcement outlasts grout-based finishes by decades. No re-caulking. No mold lines." },
+      { icon: "Clock", title: "Typical 2 to 5 Day Window", body: "Most Metairie residential bathroom installs run 2 to 5 working days (confirmed per job after site inspection) versus 3–4 weeks for full tile replacement." },
+      { icon: "ShieldCheck", title: "Built for Louisiana Humidity", body: "Sealed microcement eliminates grout lines where moisture and mold settle. Easy to wipe clean with no re-grouting." },
     ],
-    serviceAreas: ["Old Metairie", "Bucktown", "Lakeview", "Bonnabel", "Fat City", "Airline Park", "Kenner", "River Ridge"],
+    serviceAreas: ["Old Metairie", "Bucktown", "Lakeview", "Bonnabel", "Fat City", "Airline Park", "Kenner", "Harahan"],
     whereItShines: [
       "Walk-in showers — replaces tile + grout with one waterproof shell.",
       "Bathroom floors — wall-to-wall continuous surface with radiant heat compatibility.",
@@ -134,7 +134,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     ],
     faq: [
       { q: "Who installs microcement in Metairie?", a: "The Shirtless Handyman, run by Ryan Mena, installs microcement throughout Metairie, Old Metairie, Bucktown, Bonnabel, and the rest of Jefferson Parish." },
-      { q: "What's the average cost of a microcement bathroom in Metairie?", a: "Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish." },
+      { q: "What's the average cost of a microcement bathroom in Metairie?", a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): most residential projects land between $3,000 and $10,000, and exact pricing is always written after a free on-site estimate. Seamless showers start around $3,000. Full seamless bathrooms start around $6,000 (most $6,000–$10,000) and include free underfloor heating up to 88 sq ft. Venetian plaster and feature walls start around $3,000. Payment terms are 50% deposit upfront and 50% at completion." },
       { q: "Can microcement be installed on a concrete slab home?", a: "Yes — concrete slab homes (very common in Metairie) are an ideal substrate for microcement. I install directly on properly prepped concrete, often without any subfloor work." },
       { q: "How does microcement hold up in Louisiana humidity?", a: "Properly sealed microcement is fully waterproof and mold-resistant — making it especially well-suited to Metairie's humid, year-round wet climate. It's used in walk-in showers, wet rooms, and outdoor patios across the metro." },
     ],
@@ -175,7 +175,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     ],
     faq: [
       { q: "Who installs tadelakt in New Orleans?", a: "The Shirtless Handyman, run by Ryan Mena, installs tadelakt across Greater New Orleans — including Uptown, Garden District, Lakeview, Mid-City, and the Westbank." },
-      { q: "How much does a tadelakt shower cost in New Orleans?", a: "Tadelakt follows the same pricing as microcement, though the final number can differ with prep, application complexity, and wet-area requirements. Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish." },
+      { q: "How much does a tadelakt shower cost in New Orleans?", a: "Tadelakt follows the same rough ballpark structure as microcement ($1,500 minimum, most residential projects $3,000–$10,000, no upper ceiling), though exact pricing is written after a free on-site estimate based on prep, complexity, and wet-area requirements. Full bathrooms and whole-floor coatings include free underfloor heating up to 88 sq ft. Terms are 50% deposit to start and 50% at completion." },
       { q: "Is tadelakt really waterproof without a sealer?", a: "Yes. Authentic tadelakt is burnished with river stone and treated with olive-oil soap, which creates a self-sealing surface. It has been the traditional finish for Moroccan hammams (steam baths) for centuries." },
       { q: "How long does a tadelakt shower take to install?", a: "Most tadelakt shower installs take 5 to 8 days because of the multiple hand-applied layers and burnishing time. The result is a one-of-a-kind hand-finished surface that machine-made tile can never replicate." },
     ],
@@ -193,7 +193,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     eyebrow: "Rockscape Walls · New Orleans, LA",
     h1: "Custom rockscape walls — sculpted stone for your New Orleans home.",
     heroParagraph:
-      "Hand-sculpted foam panels coated in microaggregate to look and feel like carved natural stone. Backlit, textured, and completely one-of-a-kind. Built right here in New Orleans for living rooms, bedrooms, restaurants, and lobbies that need a statement piece.",
+      "Hand-sculpted foam panels coated in microaggregate to look and feel like carved natural stone. Backlit, textured, and completely one-of-a-kind. Built right here in New Orleans for residential living rooms, primary suites, home theaters, and custom homes that need a statement piece.",
     heroImage:
       "https://images.unsplash.com/photo-1738585608732-49294c24ece0?w=2000&fit=crop&fm=jpg&q=85",
     primaryCta: "Request a Custom Rockscape Consult",
@@ -202,7 +202,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     priceLow: 3500,
     benefits: [
       { icon: "Award", title: "Built for Your Exact Space", body: "We sculpt each panel to fit your wall dimensions, ceiling line, and architectural features. No two rockscape walls are alike." },
-      { icon: "Sparkles", title: "LED Backlighting Available", body: "Integrate warm or color-shifting LED behind the sculpted face for cinematic depth — perfect for living rooms and lobbies." },
+      { icon: "Sparkles", title: "LED Backlighting Available", body: "Integrate warm or color-shifting LED behind the sculpted face for architectural depth — ideal for living rooms, media walls, and primary suites." },
       { icon: "Layers", title: "Authentic Stone Texture", body: "The microaggregate finish gives every surface a real carved-rock feel — not faux paint, not printed wallpaper." },
       { icon: "ShieldCheck", title: "Lightweight & Easy to Install", body: "Foam-core panels mean I can install on any standard drywall — no structural reinforcement needed in older NOLA homes." },
     ],
@@ -210,15 +210,15 @@ export const LOCAL_SERVICE_CONFIGS = {
     whereItShines: [
       "Living room accent walls — the single biggest impact upgrade for the dollar.",
       "Bedroom headboard walls — sculpted texture behind your bed.",
-      "Restaurant and bar interiors — a focal point that customers photograph.",
-      "Hotel lobbies and short-term rentals — instant 'wow' moment.",
+      "Home bars, media walls, and open residential living areas.",
+      "Entry foyers and residential rentals — instant architectural impact.",
       "Backlit feature niches and home theater walls.",
     ],
     faq: [
       { q: "What is a rockscape wall?", a: "A rockscape wall is a hand-sculpted accent wall made from foam-core panels coated in microaggregate to give the look and feel of carved natural stone. It can be backlit, color-tinted, or shaped to integrate with existing architecture." },
-      { q: "How much does a custom rockscape wall cost in New Orleans?", a: "Rockscape walls start around $3,500. Wall size, depth of carving, and whether LED backlighting is integrated change the number, so larger walls are quoted individually after a free site visit." },
-      { q: "Is the surface real stone?", a: "No — and that's a feature, not a bug. Real carved stone of this scale would weigh hundreds of pounds and require structural reinforcement. Our sculpted foam + microaggregate panels are lightweight, look and feel real to the touch, and install on any standard wall." },
-      { q: "How long does a rockscape wall take to install?", a: "A typical accent wall takes 3 to 6 days depending on size and detail. Larger commercial walls may take 1–2 weeks of on-site sculpting and finishing." },
+      { q: "How much does a custom rockscape wall cost in New Orleans?", a: "Rockscape walls start around $3,500 as a rough pre-visit ballpark. Wall size, depth of carving, and integrated LED backlighting change the scope, so exact pricing is always written after a free on-site estimate (50% deposit to start, 50% at completion)." },
+      { q: "Is the surface real stone?", a: "No — and that's a feature, not a bug. Real carved stone of this scale would weigh hundreds of pounds and require structural reinforcement. Sculpted foam + microaggregate panels are lightweight, look and feel real to the touch, and install on any standard wall." },
+      { q: "How long does a rockscape wall take to install?", a: "A typical residential accent wall runs 2 to 5 working days depending on size and detail. Larger custom feature walls may take 1–2 weeks of on-site sculpting and finishing (confirmed per job after the site visit)." },
     ],
   },
 
@@ -286,7 +286,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     defaultProjectType: "Handyman / Microcement",
     priceLow: 150,
     benefits: [
-      { icon: "Clock", title: "Same-Week Availability", body: "Lakeview is 12 minutes from my truck. Small repairs usually get scheduled within a week, microcement within 2–3." },
+      { icon: "Clock", title: "Direct Scheduling, No Middleman", body: "Lakeview is minutes from my Orleans Parish shop. Reach out for a free on-site estimate — typical bathroom installs run 2 to 5 working days once scheduled." },
       { icon: "ShieldCheck", title: "Locally Owned & Accountable", body: "A registered Louisiana LLC, based right here in New Orleans. Not a national franchise quote." },
       { icon: "Wrench", title: "From Drywall to Microcement", body: "One call covers handyman repairs and full seamless renovations — no juggling 3 contractors." },
       { icon: "Award", title: "Real Lakeview References", body: "Ask for a list of Lakeview clients — I'll put you in touch with neighbors who've used me." },
@@ -302,7 +302,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     faq: [
       { q: "Do you cover all of Lakeview?", a: "Yes — from Robert E. Lee down to West End and across to Lake Vista. Lakeview is one of my most-requested neighborhoods because of its post-Katrina rebuild density." },
       { q: "Can you do both handyman and microcement on the same visit?", a: "Absolutely. Many Lakeview clients book a microcement bathroom and have me knock out the to-do list (drywall patches, fixture installs, paint touch-ups) while I'm there. One trip, one invoice." },
-      { q: "How much does a Lakeview microcement bathroom cost?", a: "Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish." },
+      { q: "How much does a Lakeview microcement bathroom cost?", a: "Rough pre-visit ballparks ($1,500 minimum job size, no upper ceiling): most residential projects land between $3,000 and $10,000, and exact pricing is written after a free on-site estimate. Seamless showers start around $3,000. Full seamless bathrooms start around $6,000 (most $6,000–$10,000) and include free underfloor heating up to 88 sq ft. Terms are 50% deposit to start and 50% at completion." },
     ],
   },
 
@@ -439,7 +439,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     priceLow: 200,
     benefits: [
       { icon: "Award", title: "Historic Property Experience", body: "Quarter buildings need a craftsman who respects what's there. We test before we touch and document every step." },
-      { icon: "ShieldCheck", title: "Ready for Quarter Work", body: "Familiar with VCC restrictions, courtyard access, and STR licensing context." },
+      { icon: "ShieldCheck", title: "Ready for Quarter Work", body: "Familiar with VCC restrictions, courtyard access, and historic residential logistics." },
       { icon: "Layers", title: "Modern Finish, Historic Bones", body: "Tadelakt and microcement sit beautifully against original Quarter plaster — no seam, no joint, no jarring contrast." },
       { icon: "Clock", title: "Scheduled Around Bookings", body: "STR-friendly turnaround. We work around your guest calendar." },
     ],
@@ -491,7 +491,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     ],
     faq: [
       { q: "Do you work on Garden District historic homes?", a: "Yes — a large portion of my high-end work is Garden District renovations. We move carefully around original moldings, plaster, and trim, and we test every substrate before we apply microcement or tadelakt." },
-      { q: "What does a Garden District tadelakt shower cost?", a: "Tadelakt follows the same pricing as microcement, though the final number can differ with prep, application complexity, and wet-area requirements. Most of my projects land between $3,000 and $10,000, and every job is quoted per project after a free site visit. Seamless showers start around $3,000. Full seamless bathrooms (walls, floor, and shower in one continuous shell) start around $6,000 and include free underfloor heating — I buy the system and install it at no charge. Larger and luxury bathrooms are quoted individually. Venetian plaster and feature walls start around $3,000. The final number depends on the condition of what's there, the size, waterproofing, plumbing, fixtures, and finish." },
+      { q: "What does a Garden District tadelakt shower cost?", a: "Tadelakt follows the same rough ballpark structure as microcement ($1,500 minimum, most residential projects $3,000–$10,000, no upper ceiling), with exact pricing written after a free on-site estimate. Full seamless bathrooms and whole-floor coatings include free underfloor heating up to 88 sq ft. Payment terms are 50% deposit upfront and 50% at completion." },
       { q: "Can you coordinate with our architect or designer?", a: "Absolutely. A lot of my Garden District work is designer-specified — I'm comfortable presenting samples, color matching, and meeting on-site to walk specs." },
     ],
   },
@@ -504,7 +504,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     city: "Mandeville",
     title: "Microcement Mandeville LA | Seamless Showers on the Northshore — The Shirtless Handyman",
     description:
-      "Seamless microcement showers and bathrooms in Mandeville and across the Northshore. Three-layer waterproofing, no grout, no seams, no mold. Free underfloor heating with a whole-bathroom renovation. Call 504-264-4919.",
+      "Seamless microcement showers and bathrooms in Mandeville and across the Northshore. Three-layer waterproofing, no grout, no seams, no mold. Free underfloor heating up to 88 sq ft with a whole-bathroom renovation or whole-floor coating. Call 504-264-4919.",
     eyebrow: "Microcement · Mandeville, LA",
     h1: "Mandeville showers without grout, seams, or a place for mold.",
     heroParagraph:
@@ -517,7 +517,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     benefits: [
       { icon: "Layers", title: "Three layers, explained in person", body: "Reinforced substrate, a waterproofing layer through the wet zone and into the drain and pan, then the sealed microcement. I walk each layer before you commit." },
       { icon: "Droplets", title: "No grout, no seams, no mold habitat", body: "One continuous surface. There's no grout line for lake humidity to sit in." },
-      { icon: "Flame", title: "Free heated floors with a full bathroom", body: "Book a whole-bathroom renovation and I buy and install the underfloor heating at no charge." },
+      { icon: "Flame", title: "Free heated floors up to 88 sq ft", body: "Book a whole-bathroom renovation or whole-floor coating and I supply and install underfloor heating up to 88 sq ft at no charge." },
       { icon: "Award", title: "I come to you", body: "Site visits on the Northshore are with me, the same person who trowels the finish. Call or text 504-264-4919." },
     ],
     serviceAreas: ["Old Mandeville", "Fontainebleau", "Lewisburg", "Madisonville", "Lacombe", "Covington"],
@@ -531,7 +531,7 @@ export const LOCAL_SERVICE_CONFIGS = {
       { q: "Do you actually come to Mandeville?", a: "Yes. I work the New Orleans metro and the Northshore, including Mandeville, Madisonville, Covington, and Slidell. The site visit is at your house. Call or text 504-264-4919." },
       { q: "What is the three-layer waterproofing system?", a: "Layer one is the substrate: I inspect what's there, fix what has failed, then prime and reinforce it. Layer two is the waterproofing through the wet zone — corners, niche, and the drain and pan — so water has a path out, not into the wall. Layer three is the hand-troweled microcement, sealed. No grout and no seams in that finish." },
       { q: "Will mold grow in a Mandeville microcement shower?", a: "Mold in tile showers usually lives in grout and failing caulk. A sealed microcement shower is one surface, so there is no grout for it to live in. It still needs normal cleaning and ventilation, which I go over at handoff." },
-      { q: "Is underfloor heating included?", a: "With a whole-bathroom renovation, yes. I buy the underfloor heating system and install it at no charge. A shower-only job is scoped on its own at the site visit." },
+      { q: "Is underfloor heating included?", a: "With a whole-bathroom renovation or whole-floor coating, yes — I supply and install underfloor heating up to 88 sq ft at no charge. A shower-only job is scoped on its own at the free on-site estimate." },
     ],
   },
 
@@ -542,7 +542,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     city: "Covington",
     title: "Microcement Covington LA | Seamless Northshore Bathrooms — The Shirtless Handyman",
     description:
-      "Microcement showers and full bathrooms in Covington, LA. A three-layer waterproofing system, no grout, no seams, no mold. Free underfloor heating when you renovate the whole bathroom. Call 504-264-4919.",
+      "Microcement showers and full bathrooms in Covington, LA. A three-layer waterproofing system, no grout, no seams, no mold. Free underfloor heating up to 88 sq ft with a whole-bathroom renovation or whole-floor coating. Call 504-264-4919.",
     eyebrow: "Microcement · Covington, LA",
     h1: "Covington bathrooms finished as one surface — no grout lines to scrub.",
     heroParagraph:
@@ -555,7 +555,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     benefits: [
       { icon: "ShieldCheck", title: "Waterproofing you can ask about", body: "Ask how the shower is waterproofed, ask to see past work and the layers used, and ask about the drain and the pan. I answer those on the site visit." },
       { icon: "Droplets", title: "Built for Northshore humidity", body: "No grout joints and no caulk seams for moisture to sit in. One sealed surface from the floor up through the niche." },
-      { icon: "Flame", title: "Heated floor with the full renovation", body: "A whole-bathroom renovation includes underfloor heating. I supply the system and install it." },
+      { icon: "Flame", title: "Free heated floor up to 88 sq ft", body: "A whole-bathroom renovation or whole-floor coating includes underfloor heating up to 88 sq ft — supplied and installed at no charge." },
       { icon: "Layers", title: "Often over sound existing tile", body: "If the tile is stable, the new layers can go over it. If the pan has failed, I show you and we rebuild that part." },
     ],
     serviceAreas: ["Downtown Covington", "Covington", "Madisonville", "Abita Springs", "Mandeville", "Folsom"],
@@ -568,7 +568,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     faq: [
       { q: "How do you waterproof a Covington shower?", a: "In three layers. First I repair and reinforce the substrate. Then I install a waterproofing layer through the wet zone and tie it into the corners, niche, drain, and pan. Last is the hand-troweled microcement, sealed, with no grout and no seams. I show you which of those layers your bathroom actually needs." },
       { q: "Can I see the layers on a finished job?", a: "Yes. Ask to see past work and I'll walk the layers — what sits under the finish and how the drain and pan were handled. That's the useful question, and I can answer it in person. Text 504-264-4919." },
-      { q: "Do whole Covington bathrooms include heated floors?", a: "Yes. Book the whole-bathroom renovation and I buy and install the underfloor heating at no charge." },
+      { q: "Do whole Covington bathrooms include heated floors?", a: "Yes. Book a whole-bathroom renovation or whole-floor coating and I supply and install underfloor heating up to 88 sq ft at no charge." },
       { q: "Is there grout to maintain?", a: "No. The finish is continuous. Mold that used to live in grout lines doesn't have that joint to occupy. Clean it like a shower and ventilate the room." },
     ],
   },
@@ -580,7 +580,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     city: "Slidell",
     title: "Microcement Slidell LA | Seamless Showers, No Grout — The Shirtless Handyman",
     description:
-      "Seamless microcement showers in Slidell and the east Northshore. Three-layer waterproofing, no grout, no seams, no mold. Free underfloor heating with a whole-bathroom renovation. Call 504-264-4919.",
+      "Seamless microcement showers in Slidell and the east Northshore. Three-layer waterproofing, no grout, no seams, no mold. Free underfloor heating up to 88 sq ft with a whole-bathroom renovation or whole-floor coating. Call 504-264-4919.",
     eyebrow: "Microcement · Slidell, LA",
     h1: "Slidell showers with nowhere for mold to settle in.",
     heroParagraph:
@@ -593,7 +593,7 @@ export const LOCAL_SERVICE_CONFIGS = {
     benefits: [
       { icon: "Droplets", title: "No grout lines in the wet zone", body: "The mold problem in a tile shower is usually the joint. Microcement doesn't have one." },
       { icon: "Layers", title: "Drain and pan are part of the system", body: "Layer two of the waterproofing is detailed at the drain and the pan, not just rolled on the walls." },
-      { icon: "Flame", title: "Free heat on a full bathroom", body: "A whole-bathroom renovation includes the underfloor heating system, supplied and installed." },
+      { icon: "Flame", title: "Free heated floor up to 88 sq ft", body: "A whole-bathroom renovation or whole-floor coating includes underfloor heating up to 88 sq ft, supplied and installed at no charge." },
       { icon: "Clock", title: "One person, start to finish", body: "I quote it and I install it. Call or text 504-264-4919 to set the site visit." },
     ],
     serviceAreas: ["Olde Towne", "Eden Isles", "Pearl River", "Slidell", "Lacombe", "Mandeville"],
@@ -607,7 +607,7 @@ export const LOCAL_SERVICE_CONFIGS = {
       { q: "Do you work in Slidell?", a: "Yes. Slidell, Eden Isles, Olde Towne, and the rest of the east Northshore are in the area I drive for site visits and installs, along with Mandeville and Covington. Text 504-264-4919." },
       { q: "What are the three layers?", a: "A repaired and reinforced substrate, a waterproofing layer carried through the corners, niche, drain, and pan, and the sealed microcement finish. No grout and no seams in that last layer. I name which layers your shower needs after I see it." },
       { q: "What should I ask you on the site visit?", a: "Ask how the shower is waterproofed, ask to see past work and the layers used, and ask about the drain and the pan. I'll answer those against your actual bathroom, not a brochure." },
-      { q: "When is the heated floor included?", a: "When the job is a whole-bathroom renovation. I purchase the underfloor heating and install it as part of that scope." },
+      { q: "When is the heated floor included?", a: "With any whole-bathroom renovation or whole-floor coating — I supply and install underfloor heating up to 88 sq ft at no charge." },
     ],
   },
 };

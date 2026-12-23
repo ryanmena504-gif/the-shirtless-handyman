@@ -11,7 +11,7 @@ const SESSION_STORAGE_KEY = "shh_chat_session_v1";
 
 // Whitelist of site paths the AI is allowed to link to. Anything else stays as
 // plain text — the AI cannot fabricate a route into a live link.
-const KNOWN_PATHS = ["/book", "/upload", "/faq", "/portfolio", "/about", "/blog", "/shop"];
+const KNOWN_PATHS = ["/book", "/contractors", "/finishes", "/upload", "/faq", "/portfolio", "/about", "/blog", "/shop"];
 
 /**
  * Render a chat message string as React nodes, converting known site paths,
@@ -89,16 +89,16 @@ function renderChatMessage(text) {
 }
 
 const QUICK_REPLIES = [
-  "Bathroom remodel",
-  "Microcement floors",
-  "Rockscape wall",
-  "How much does it cost?",
+  "Seamless shower",
+  "Full bathroom + free heat",
+  "GC / Designer sample boards",
+  "Rough pricing ballpark?",
 ];
 
 const WELCOME_MESSAGE = {
   role: "assistant",
   content:
-    "Hey — I'm Ryan. Tell me about your space — what room, what surface, anything you're trying to fix — and I'll give you a real ballpark and steer you toward the right finish. What are you thinking?",
+    "Hey — I'm Ryan. Tell me about your residential space (or residential GC/designer project) — what room, what surface, or which flat finish you're eyeing — and I'll give you a rough pre-visit ballpark. What are you working on?",
 };
 
 function genSessionId() {
@@ -326,12 +326,18 @@ export function ChatWidget() {
               {bookingOpen && (
                 <BookingPanel
                   sessionId={sessionId}
+                  chatContext={messages
+                    .filter((m) => m.role === "user")
+                    .map((m) => m.content)
+                    .slice(-3)
+                    .join(" | ")
+                    .slice(0, 320)}
                   onBooked={(b) => {
                     setMessages((m) => [
                       ...m,
                       {
                         role: "assistant",
-                        content: `You're booked for ${b?.message ? b.message.replace("You're booked for ", "") : "your slot"}. I'll text you 10–15 min before to confirm.`,
+                        content: `You're booked for ${b?.message ? b.message.replace("You're booked for ", "") : "your slot"}. I'll text you to confirm.`,
                       },
                     ]);
                   }}
